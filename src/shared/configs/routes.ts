@@ -1,1 +1,4 @@
-export const ROUTES = { game: { path: '/' } } as const;
+export const ROUTES = {
+  game: { path: '/' },
+  embedded: { path: '/index.html' },
+} as const;

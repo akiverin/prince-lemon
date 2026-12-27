@@ -2,8 +2,9 @@ import { observer } from 'mobx-react-lite';
 import * as React from 'react';
 
 import { useGameStore } from 'contexts/game/model/GameStore';
-import { NAMES, RECIPES } from 'entities/Recipe/model/catalog';
-import { PRODUCT_IDS, type ProductId } from 'entities/Recipe/model/types';
+import { RECIPES } from 'entities/Recipe/model/catalog';
+import type { ProductId } from 'entities/Recipe/model/types';
+import PlayingCard3D from 'entities/Recipe/ui/PlayingCard3D';
 import Art from 'shared/ui/Art';
 import { BaseClickable } from 'shared/ui/BaseClickable';
 import Modal from 'shared/ui/Modal';
@@ -65,13 +66,8 @@ const CardViewer: React.FC<Props> = ({ dish, art, label, disabled }) => {
   const current = selected ?? dish ?? deck[0];
   const product = current as ProductId;
   const recipe = dish ? RECIPES.find((r) => r.id === current) : null;
-  const number = recipe
-    ? RECIPES.indexOf(recipe) + 1
-    : PRODUCT_IDS.indexOf(product) + 1;
-  const rare = recipe
-    ? data.covers.includes(current)
-    : data.levels.includes(product);
-  const name = recipe?.name ?? NAMES[product];
+  const number = recipe ? RECIPES.indexOf(recipe) + 1 : 0;
+  const rare = data.covers.includes(current);
 
   return (
     <>
@@ -89,41 +85,50 @@ const CardViewer: React.FC<Props> = ({ dish, art, label, disabled }) => {
         </span>
       </BaseClickable>
       {selected && (
-        <Modal title={dish ? 'Блюда в 3D' : 'Продукты в 3D'} onClose={close}>
-          <div
-            className={s.root__card}
-            key={current}
-            data-rare={rare}
-            data-dish={!!dish}
-          >
-            <div className={s.root__stage}>
-              <div className={s.root__index}>
-                № {String(number).padStart(2, '0')}
-                {rare && (dish ? ' ★' : ' • II')}
+        <Modal title={dish ? 'Блюда в 3D' : 'Мои карты'} onClose={close}>
+          {recipe ? (
+            <div
+              className={s.root__card}
+              key={current}
+              data-rare={rare}
+              data-dish={!!dish}
+            >
+              <div className={s.root__stage}>
+                <div className={s.root__index}>
+                  № {String(number).padStart(2, '0')}
+                  {rare && ' ★'}
+                </div>
+                <BaseClickable
+                  className={s.root__zoom}
+                  aria-label={zoom ? 'Уменьшить' : 'Увеличить'}
+                  aria-pressed={zoom}
+                  onClick={toggle}
+                >
+                  {zoom ? <IconZoomOut /> : <IconZoomIn />}
+                </BaseClickable>
+                <React.Suspense fallback={<Art name={current} />}>
+                  <Turntable
+                    id={current}
+                    name={recipe.name}
+                    pitch={recipe.category !== 'Напиток' ? 0.58 : 0.25}
+                    zoom={zoom}
+                    motion={data.motion}
+                    className={s.root__model}
+                  />
+                </React.Suspense>
               </div>
-              <BaseClickable
-                className={s.root__zoom}
-                aria-label={zoom ? 'Уменьшить' : 'Увеличить'}
-                aria-pressed={zoom}
-                onClick={toggle}
-              >
-                {zoom ? <IconZoomOut /> : <IconZoomIn />}
-              </BaseClickable>
-              <React.Suspense fallback={<Art name={current} />}>
-                <Turntable
-                  id={current}
-                  name={name}
-                  pitch={recipe && recipe.category !== 'Напиток' ? 0.58 : 0.25}
-                  zoom={zoom}
-                  motion={data.motion}
-                  className={s.root__model}
-                />
-              </React.Suspense>
+              <div className={s.root__caption} aria-live="polite">
+                {recipe.name}
+              </div>
             </div>
-            <div className={s.root__caption} aria-live="polite">
-              {name}
-            </div>
-          </div>
+          ) : (
+            <PlayingCard3D
+              key={current}
+              id={product}
+              level={data.levels.includes(product)}
+              motion={data.motion}
+            />
+          )}
           <div className={s.root__controls}>
             <BaseClickable
               aria-label="Предыдущая карта"
@@ -134,7 +139,8 @@ const CardViewer: React.FC<Props> = ({ dish, art, label, disabled }) => {
               <IconChevronLeft />
             </BaseClickable>
             <span>
-              <IconRotate360 size={22} /> Вращай модель
+              <IconRotate360 size={22} />{' '}
+              {recipe ? 'Вращай блюдо' : 'Тяни или нажми'}
             </span>
             <BaseClickable
               aria-label="Следующая карта"

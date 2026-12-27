@@ -5,10 +5,9 @@ import { expect, it } from 'vitest';
 import { RECIPES } from 'entities/Recipe/model/catalog';
 import { buildModel } from 'entities/Recipe/model/sculpt/model';
 import { Painter } from 'entities/Recipe/model/sculpt/paint';
-import { PRODUCT_IDS } from 'entities/Recipe/model/types';
 
-it('renders a distinct solid for every card, from either side, without hidden startup textures', () => {
-  const ids = [...PRODUCT_IDS, ...RECIPES.map((recipe) => recipe.id)];
+it('renders a distinct solid for every dish, from either side, without hidden startup textures', () => {
+  const ids = RECIPES.map((recipe) => recipe.id);
   const frontViews = new Set<string>();
   const size = 88;
 

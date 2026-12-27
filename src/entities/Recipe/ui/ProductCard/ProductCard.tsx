@@ -34,6 +34,7 @@ const ProductCard: React.FC<Props> = ({
     disabled={locked}
     className={cn(s.root, big && s.root_big, selected && s.root_selected)}
     data-card={id}
+    data-level={level ? 2 : 1}
     value={id}
     onClickWithValue={onPick}
   >

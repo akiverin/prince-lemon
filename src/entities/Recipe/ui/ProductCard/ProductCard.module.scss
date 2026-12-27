@@ -133,6 +133,29 @@
     font-size: clamp(0.65rem, 13.5cqw, 1.09rem);
     letter-spacing: -0.03em;
   }
+  &[data-level="2"] {
+    --card: #{$color-yellow};
+    background: linear-gradient(
+      128deg,
+      #f4b52c,
+      #ffed9b 27%,
+      #fff8d6 46%,
+      #ffc447 78%
+    );
+    #{$self}__art {
+      background:
+        url("assets/foil.svg") center/cover,
+        radial-gradient(ellipse, #fff7c2 18%, #ffce49 70%, #df8720);
+      box-shadow:
+        inset 0 0 0 0.17rem #ffc339,
+        inset 0 0 0 0.26rem #fff8cf;
+    }
+    #{$self}__level {
+      border-color: $color-ink;
+      color: $color-yellow;
+      background: $color-ink;
+    }
+  }
   &_selected {
     border-color: $color-blue;
     color: $color-blue;

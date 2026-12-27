@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 370" fill="none" stroke="#2249a8" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="glint" fill="#2249a8" stroke="none" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11Z"/>
+    <g id="corner">
+      <path stroke-width="2" d="M36 114C24 84 35 33 81 34Q100 34 118 51M35 114Q38 88 60 82C93 76 99 53 80 50Q68 49 68 61T80 65M44 59Q53 79 31 88M50 45Q73 38 89 33"/>
+      <path fill="#2249a8" stroke="none" d="M35 101Q30 79 51 72Q47 95 35 101M42 63Q50 49 59 58Q59 71 42 63M67 35Q91 17 104 34Q86 40 67 35M44 53Q22 52 26 36Q40 34 44 53M51 43Q42 34 49 24Q63 27 51 43M37 62Q20 58 25 75Q37 71 37 62"/>
+      <circle cx="100" cy="58" r="3" fill="#2249a8"/>
+      <use xlink:href="#glint" x="112" y="72"/>
+      <path d="M18 152Q22 124 42 107Q69 83 97 88M97 88C73 82 57 89 43 101" stroke-width="1.5"/>
+      <path fill="#2249a8" stroke="none" d="M35 154Q31 136 47 121Q49 138 35 154M51 116Q57 97 74 98Q69 108 51 116"/>
+    </g>
+    <g id="pair">
+      <use xlink:href="#corner"/>
+      <use xlink:href="#corner" transform="translate(300) scale(-1 1)"/>
+      <path d="M103 19Q131 21 150 45Q169 21 197 19M111 28Q133 42 138 61L150 72L162 61Q167 42 189 28" stroke-width="2"/>
+      <use xlink:href="#glint" x="150" y="56"/>
+      <path d="M144 24L150 17L156 24L150 32Z" fill="#2249a8"/>
+    </g>
+    <path id="pulp" fill="#2249a8" stroke="none" d="M-1-6L-9-30Q-10-35 0-35Q10-35 9-30L1-6Z"/>
+    <g id="ring">
+      <path d="M0-100L6-91L0-84L-6-91Z" fill="#2249a8"/>
+      <circle cx="12" cy="-91" r="2.5" fill="#2249a8" stroke="none"/>
+    </g>
+    <g id="quarter">
+      <use xlink:href="#ring"/>
+      <use xlink:href="#ring" transform="rotate(15)"/>
+      <use xlink:href="#ring" transform="rotate(30)"/>
+      <use xlink:href="#ring" transform="rotate(45)"/>
+      <use xlink:href="#ring" transform="rotate(60)"/>
+      <use xlink:href="#ring" transform="rotate(75)"/>
+    </g>
+  </defs>
+  <rect x="10" y="10" width="280" height="350" rx="20" stroke-width="3"/>
+  <rect x="17" y="17" width="266" height="336" rx="15"/>
+  <use xlink:href="#pair"/>
+  <use xlink:href="#pair" transform="translate(300 370) rotate(180)"/>
+  <use xlink:href="#glint" transform="translate(32 185) scale(1.3 2.3)"/>
+  <use xlink:href="#glint" transform="translate(268 185) scale(1.3 2.3)"/>
+  <g transform="translate(150 185)">
+    <circle r="103" stroke-width="2"/>
+    <use xlink:href="#quarter"/>
+    <use xlink:href="#quarter" transform="rotate(90)"/>
+    <use xlink:href="#quarter" transform="rotate(180)"/>
+    <use xlink:href="#quarter" transform="rotate(270)"/>
+    <circle r="81" stroke-width="3"/>
+    <circle r="75"/>
+    <g transform="translate(0 12)">
+      <circle r="43" stroke-width="5"/>
+      <circle r="38"/>
+      <use xlink:href="#pulp"/>
+      <use xlink:href="#pulp" transform="rotate(45)"/>
+      <use xlink:href="#pulp" transform="rotate(90)"/>
+      <use xlink:href="#pulp" transform="rotate(135)"/>
+      <use xlink:href="#pulp" transform="rotate(180)"/>
+      <use xlink:href="#pulp" transform="rotate(225)"/>
+      <use xlink:href="#pulp" transform="rotate(270)"/>
+      <use xlink:href="#pulp" transform="rotate(315)"/>
+    </g>
+    <path d="M-21-35L-31-56L-11-49L0-68L11-49L31-56L21-35Q0-43-21-35ZM-5-50L0-44L5-50L0-57Z" fill="#2249a8" fill-rule="evenodd"/>
+    <use xlink:href="#glint" x="-60"/>
+    <use xlink:href="#glint" x="60"/>
+    <path d="M-41 49Q-58 30-54 13Q-45 28-41 49M41 49Q58 30 54 13Q45 28 41 49" fill="#2249a8"/>
+    <path d="M-22 59Q0 70 22 59" stroke-width="2.5"/>
+  </g>
+</svg>

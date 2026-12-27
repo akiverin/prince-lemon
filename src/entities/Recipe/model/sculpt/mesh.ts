@@ -1,6 +1,6 @@
 // Right-handed coordinates, Y up. Only the currently inspected model is built.
 export type Vec = [number, number, number];
-type Profile = [radius: number, height: number][];
+type Profile = [radius: number, height: number, glaze?: number][];
 const tau = Math.PI * 2;
 const origin: Vec = [0, 0, 0];
 
@@ -30,13 +30,13 @@ export class Mesh {
     rotation: Vec,
     rows: number,
     cols: number,
-    point: (i: number, j: number) => [Vec, Vec],
+    point: (i: number, j: number) => [Vec, Vec, number?],
   ) {
     const turn = rotate(rotation);
 
     for (let i = 0; i < rows; i++) {
       for (let j = 0; j < cols; j++) {
-        const [offset, normal] = point(i, j);
+        const [offset, normal, tint] = point(i, j);
         const [x, y, z] = turn(offset);
         const [nx, ny, nz] = turn(normal);
         const idx = this.coords.length / 7;
@@ -48,7 +48,7 @@ export class Mesh {
           nx,
           ny,
           nz,
-          color,
+          tint ?? color,
         );
         if (i && j) {
           this.faces.push(
@@ -77,7 +77,7 @@ export class Mesh {
       profile.length,
       segments + 1,
       (i, j) => {
-        const [r, y] = profile[i];
+        const [r, y, glaze] = profile[i];
         const [r0, y0] = profile[Math.max(0, i - 1)],
           [r1, y1] = profile[Math.min(profile.length - 1, i + 1)];
         const len = Math.hypot(r1 - r0, y1 - y0) || 1;
@@ -87,6 +87,7 @@ export class Mesh {
         return [
           [r * ca, y, r * sa],
           [(ca * (y1 - y0)) / len, (r0 - r1) / len, (sa * (y1 - y0)) / len],
+          glaze,
         ];
       },
     );
@@ -160,12 +161,19 @@ export class Mesh {
     tube: number,
     rotation: Vec = origin,
   ) {
-    const profile: Profile = Array.from({ length: 11 }, (_, i) => [
-      radius + tube * Math.cos((tau * i) / 10),
-      tube * Math.sin((tau * i) / 10),
+    const sides = tube < 0.045 ? 6 : 8;
+    const profile: Profile = Array.from({ length: sides + 1 }, (_, i) => [
+      radius + tube * Math.cos((tau * i) / sides),
+      tube * Math.sin((tau * i) / sides),
     ]);
 
-    this.lathe(color, center, profile, rotation, 48);
+    this.lathe(
+      color,
+      center,
+      profile,
+      rotation,
+      Math.min(48, Math.max(14, Math.ceil(48 * Math.sqrt(radius)))),
+    );
   }
   rod(color: number, start: Vec, end: Vec, radius: number) {
     const [x, y, z] = start,

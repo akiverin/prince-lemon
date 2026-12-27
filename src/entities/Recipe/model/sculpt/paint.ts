@@ -67,14 +67,17 @@ export class Painter {
         nz = v[i + 4] * b + n * a;
       const light = Math.max(-0.6, -0.52 * nx + 0.72 * ny + 0.46 * nz);
       const rim = Math.max(0, 0.42 - nz);
-      const key = 0.815 + light * 0.24;
+      const key = 0.855 + light * 0.195;
       const gloss = Math.max(0, -0.29 * nx + 0.41 * ny + 0.864 * nz);
-      const highlight = 47 * gloss ** 18 + rim * 23;
+      const square = gloss * gloss;
+      const fourth = square * square;
+      const eighth = fourth * fourth;
+      const highlight = 37 * eighth * eighth * square + rim * 14;
       const rgb = v[i + 6];
 
       out[i + 3] = (rgb >> 16) * key + highlight;
       out[i + 4] = ((rgb >> 8) & 255) * key + highlight + 2;
-      out[i + 5] = (rgb & 255) * (0.86 + light * 0.14) + highlight + 7;
+      out[i + 5] = (rgb & 255) * (0.9 + light * 0.105) + highlight + 7;
     }
   }
 
@@ -105,6 +108,10 @@ export class Painter {
       bottom = Math.min(size - 1, Math.max(ay, by, cy));
     const left = Math.max(0, Math.ceil(Math.min(ax, bx, cx))),
       right = Math.min(size - 1, Math.max(ax, bx, cx)) | 0;
+
+    if (top > bottom || left > right) {
+      return;
+    }
     const dx1 = (by - cy) / det,
       dy1 = (cx - bx) / det,
       dx2 = (cy - ay) / det,
@@ -141,11 +148,11 @@ export class Painter {
   private ink(pixels: Uint8ClampedArray) {
     const size = this.size,
       d = this.z;
-    const w = Math.max(1, Math.round(size / 180)),
+    const w = Math.max(1, Math.round(size / 143)),
       h = w * size;
-    const threshold = size * 0.055;
+    const threshold = size * 0.043;
 
-    for (let i = h; i < d.length - h; i++) {
+    for (let i = h * 2; i < d.length - h * 2; i++) {
       const z = d[i];
 
       if (z === -Infinity) {
@@ -157,11 +164,11 @@ export class Painter {
         Math.max(d[i - 2 * w], d[i + 2 * w], d[i - 2 * h], d[i + 2 * h]) - z;
       const tone =
         edge === Infinity
-          ? 0.96
+          ? 1
           : edge > threshold
-            ? 0.36
+            ? Math.min(0.86, 0.31 + (edge / size) * 3)
             : contact > threshold
-              ? 0.14
+              ? Math.min(0.42, (contact / size) * 1.8)
               : 0;
 
       if (tone) {

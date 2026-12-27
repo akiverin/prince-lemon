@@ -68,3 +68,27 @@ it('все рецепты выгружаются с составом и прон
     }
   }
 });
+
+it('источники уникальны, доступны в заметках и не попадают в простой список покупок', () => {
+  const pages = new Set<string>();
+
+  for (const recipe of RECIPES) {
+    const { url, publisher } = recipe.source;
+
+    expect(new URL(url).protocol).toBe('https:');
+    expect(recipeNote(recipe, 2).text).toContain(publisher);
+    expect(recipeNote(recipe, 2).text).toContain(url);
+    pages.add(url);
+  }
+  expect(pages.size).toBe(RECIPES.length);
+  const input = { day: 1, servings: 3, missing: [] };
+  const items = RECIPES.slice(0, 3);
+  const { text } = shoppingNote({ ...input, recipes: items });
+
+  expect(shoppingNote({ ...input, recipes: [] }).text).not.toContain(
+    'https://',
+  );
+  for (const item of items) {
+    expect(text).toContain(item.source.url);
+  }
+});

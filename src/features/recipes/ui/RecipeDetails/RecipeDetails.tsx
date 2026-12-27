@@ -4,7 +4,7 @@ import * as React from 'react';
 import { useGameStore } from 'contexts/game/model/GameStore';
 import { NAMES } from 'entities/Recipe/model/catalog';
 import {
-  directions,
+  recipeSteps,
   recipeNote,
   servingAmount,
 } from 'entities/Recipe/model/notes';
@@ -14,6 +14,8 @@ import ServingPicker from 'entities/Recipe/ui/ServingPicker';
 import CardViewer from 'features/collection/ui/CardViewer';
 import ActionButton from 'shared/ui/ActionButton';
 import Art from 'shared/ui/Art';
+import { BaseClickable } from 'shared/ui/BaseClickable';
+import IconExternalLink from 'shared/ui/icons/IconExternalLink';
 
 import s from './RecipeDetails.module.scss';
 
@@ -52,7 +54,15 @@ const RecipeDetails: React.FC<{ recipe: Recipe }> = ({ recipe }) => {
           {recipe.extras.join(', ')}.
         </p>
       )}
-      <p>{directions(recipe, servings)}</p>
+      <ol className={s.root__steps}>
+        {recipeSteps(recipe, servings).map((step) => (
+          <li key={step}>{step}</li>
+        ))}
+      </ol>
+      <BaseClickable href={recipe.source.url} className={s.root__reference}>
+        Другой вариант · {recipe.source.publisher}
+        <IconExternalLink size={16} aria-hidden />
+      </BaseClickable>
       <NoteActions note={note} key={note.text} />
       {level && recipe.upgrade && (
         <b>Нужна карта «{NAMES[recipe.upgrade]} II»</b>

@@ -47,6 +47,7 @@
   "include": [
     "src",
     "tests",
-    "vite.config.ts"
+    "vite.config.ts",
+    "tools/cookbook/book.ts"
   ]
 }

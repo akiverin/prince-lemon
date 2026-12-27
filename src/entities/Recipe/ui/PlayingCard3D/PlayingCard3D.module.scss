@@ -337,7 +337,17 @@
     clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
   }
 
+  &__body:not([data-back]) &__back,
+  &__body[data-back] &__front {
+    visibility: hidden;
+  }
+
   @media (prefers-reduced-motion: no-preference) {
+    // At 69 ms this easing reaches 90 degrees. During drag the switch is immediate.
+    &[data-motion="true"] &__body:not([data-drag]) &__back,
+    &[data-motion="true"] &__body:not([data-drag]) &__front {
+      transition: visibility 0s 69ms;
+    }
     &[data-motion="true"] &__body:not([data-drag]) {
       transition:
         transform 0.57s cubic-bezier(0.18, 0.8, 0.22, 1.085),

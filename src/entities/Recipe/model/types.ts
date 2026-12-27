@@ -41,6 +41,7 @@ export type Recipe = {
   upgrade?: ProductId;
   extras: string[];
   instructions: string;
+  source: { publisher: string; url: string };
   riddle?: string;
 };
 
@@ -76,3 +77,6 @@ export const withWish = (entry: RecipeEntry): Recipe => ({
 });
 
 export const BUTTER = 'сливочное масло';
+
+export const GASTRONOM = 'Гастрономъ';
+export const FOOD = 'Food.ru';

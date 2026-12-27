@@ -8,6 +8,32 @@
     font-size: 0.92rem;
     color: $color-muted;
   }
+  &__steps {
+    display: grid;
+    gap: 0.38rem;
+    margin: 0;
+    padding-inline-start: 1.55rem;
+    font-size: 0.94rem;
+    li::marker {
+      font-weight: 800;
+      color: $color-blue;
+    }
+  }
+  &__reference {
+    @include row(0.32rem);
+    width: fit-content;
+    min-height: 2.5rem;
+    font-size: 0.91rem;
+    font-weight: 700;
+    color: $color-blue;
+    text-underline-offset: 0.2em;
+    svg {
+      flex: none;
+    }
+    &:hover {
+      color: $color-ink;
+    }
+  }
   &__portions {
     display: flex;
     flex-wrap: wrap;

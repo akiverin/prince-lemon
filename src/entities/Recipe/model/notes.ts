@@ -34,8 +34,11 @@ export const directions = (recipe: Recipe, servings: number): string => {
     );
 };
 
+export const recipeSteps = (recipe: Recipe, servings: number): string[] =>
+  directions(recipe, servings).split(/(?<=\.) (?=[А-ЯЁ])/u);
+
 const recipeBody = (recipe: Recipe, servings: number): string => {
-  const steps = directions(recipe, servings).split(/(?<=\.) (?=[А-ЯЁ])/u);
+  const steps = recipeSteps(recipe, servings);
 
   return [
     'Ингредиенты',
@@ -44,6 +47,9 @@ const recipeBody = (recipe: Recipe, servings: number): string => {
     '',
     'Как готовить',
     ...steps.map((step, index) => index + 1 + '. ' + step),
+    '',
+    'Другой вариант · ' + recipe.source.publisher,
+    recipe.source.url,
   ].join('\n');
 };
 

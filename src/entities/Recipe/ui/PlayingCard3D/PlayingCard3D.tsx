@@ -44,6 +44,7 @@ const PlayingCard3D: React.FC<Props> = ({ id, level, motion }) => {
       return;
     }
     el.style.transform = 'rotateX(' + pitch + 'deg) rotateY(' + yaw + 'deg)';
+    el.toggleAttribute('data-back', Math.abs(Math.round(yaw / 180) % 2) === 1);
     const light = 50 + 42 * Math.sin((yaw * Math.PI) / 90);
 
     el.style.setProperty('--light', light + '%');

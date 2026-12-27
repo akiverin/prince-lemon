@@ -1,6 +1,6 @@
 import * as React from 'react';
 
-type Props<T> = Omit<
+type ButtonProps<T> = Omit<
   React.ComponentPropsWithoutRef<'button'>,
   'value' | 'style' | 'type'
 > &
@@ -9,12 +9,20 @@ type Props<T> = Omit<
     | { value?: never; onClickWithValue?: never }
   );
 
-export function BaseClickable<T>({
-  onClickWithValue,
-  value,
-  onClick,
-  ...props
-}: Props<T>): React.ReactElement {
+type ExternalLinkProps = {
+  href: string;
+  className?: string;
+  children: React.ReactNode;
+};
+
+export function BaseClickable<T>(
+  input: ButtonProps<T> | ExternalLinkProps,
+): React.ReactElement {
+  if ('href' in input) {
+    return <a target="_blank" rel="noopener noreferrer" {...input} />;
+  }
+
+  const { onClickWithValue, value, onClick, ...props } = input;
   const handleClick = (event: React.MouseEvent<HTMLButtonElement>): void => {
     if (onClickWithValue) {
       onClickWithValue(value);

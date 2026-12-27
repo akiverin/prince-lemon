@@ -1,0 +1,186 @@
+.root {
+  $self: &;
+
+  @include click;
+  position: relative;
+  flex-shrink: 0;
+  justify-self: center;
+  > span {
+    @include pill;
+    gap: 0.2rem;
+    padding: 0.35rem 0.55rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    background: $color-cream;
+    box-shadow: 0 0.1rem $color-ink;
+  }
+  &[data-art="true"] {
+    display: grid;
+    place-items: center;
+    > svg {
+      width: clamp(5rem, 15dvh, 8.6rem);
+      height: auto;
+      animation: var(--motion-land) 0.4s both;
+    }
+    > span {
+      position: absolute;
+      right: -2.6rem;
+      bottom: 0.36rem;
+      rotate: -6deg;
+      background: $color-yellow;
+    }
+  }
+  &__card {
+    --card: #{$color-sky};
+    position: relative;
+    width: min(100%, 46dvh, 23rem);
+    padding: 0.53rem;
+    border: $border;
+    border-radius: 1.58rem;
+    margin: auto;
+    overflow: hidden;
+    background: linear-gradient(
+      127deg,
+      #c2fdff,
+      #fff,
+      #ffeda4 44%,
+      #f2b4bd 68%,
+      #bedbff 89%
+    );
+    box-shadow: 0 0.3rem $color-ink;
+    animation: deal 0.4s cubic-bezier(0.23, 0.75, 0.28, 1.07) both;
+    &[data-dish="true"] {
+      --card: #{$color-cream};
+    }
+    &[data-rare="true"] {
+      background: linear-gradient(
+        115deg,
+        #bf811f,
+        #fff8be,
+        #ffb733,
+        #fffde9,
+        #e6a900
+      );
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      background: linear-gradient(
+        112deg,
+        transparent 33%,
+        rgb(255 255 255 / 54%) 46%,
+        transparent 54%,
+        rgb(255 255 255 / 55%) 58%,
+        transparent 62%
+      );
+      transform: translateX(110%);
+      animation: glint 0.88s 0.15s backwards;
+      inset: 0;
+    }
+  }
+  &__stage {
+    position: relative;
+    display: grid;
+    border: $border;
+    border-radius: 1rem 1rem 0 0;
+    overflow: hidden;
+    background:
+      url("assets/foil.svg") center/cover,
+      radial-gradient(circle at 30% 22%, $color-white, transparent 61%),
+      var(--card);
+    aspect-ratio: 1;
+    place-items: center;
+    > svg {
+      position: absolute;
+      width: 68%;
+      height: 68%;
+    }
+  }
+  &__index {
+    position: absolute;
+    top: 0.7rem;
+    left: 0.85rem;
+    z-index: 1;
+    font: 400 0.89rem $font-heading;
+    pointer-events: none;
+  }
+  &__zoom {
+    @include pill;
+
+    @include click;
+    position: absolute;
+    top: 0.45rem;
+    right: 0.45rem;
+    z-index: 1;
+    width: 2.45rem;
+    height: 2.45rem;
+  }
+  &__model {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    cursor: grab;
+    filter: drop-shadow(0 0.51rem 0.13rem rgb(17 43 84 / 16%));
+    &:active {
+      cursor: grabbing;
+    }
+    &:focus-visible {
+      outline: 3px solid $color-blue;
+      outline-offset: -0.35rem;
+    }
+  }
+  &__caption {
+    display: grid;
+    min-height: 3.9rem;
+    padding: 0.44rem;
+    border: $border;
+    border-top: 0;
+    border-radius: 0 0 1rem 1rem;
+    font: 400 clamp(0.91rem, 4.6vw, 1.2rem)/1.15 $font-heading;
+    text-align: center;
+    text-wrap: balance;
+    letter-spacing: -0.035em;
+    background: $color-paper;
+    place-items: center;
+  }
+  &__controls {
+    @include row;
+    justify-content: space-between;
+    width: min(100%, 23rem);
+    margin: 0 auto;
+    button {
+      @include click;
+
+      @include pill;
+      flex-shrink: 0;
+      width: 2.8rem;
+      height: 2.8rem;
+      background: $color-yellow;
+      box-shadow: 0 0.15rem $color-ink;
+      &:disabled {
+        visibility: hidden;
+      }
+    }
+    span {
+      @include row(0.3rem);
+      font-size: clamp(0.74rem, 3.35vw, 0.95rem);
+      font-weight: 750;
+      text-align: center;
+    }
+  }
+
+  @keyframes deal {
+    from {
+      opacity: 0;
+      transform: perspective(42rem) rotateY(-48deg) rotateZ(-4deg) scale(0.92);
+    }
+  }
+
+  @keyframes glint {
+    from {
+      transform: translateX(-100%);
+    }
+  }
+}

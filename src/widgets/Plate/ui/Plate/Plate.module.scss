@@ -1,0 +1,364 @@
+.root {
+  --size: clamp(11.2rem, min(21vw, 36dvh), 21rem);
+  position: relative;
+  display: grid;
+  width: min(100%, calc(var(--size) * 1.88));
+  place-items: center;
+
+  $self: &;
+  &:not(#{$self}_reward)::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    background: url("assets/cutlery.svg") center / 100% auto no-repeat;
+    inset: 0;
+  }
+  &[data-cooking="true"]::before {
+    animation: clink 0.28s 0.65s ease-out;
+  }
+  &__shine {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    i {
+      @include glint;
+      width: 5%;
+      color: $color-white;
+      &:first-child {
+        top: 1%;
+        left: 22%;
+        color: $color-blue;
+      }
+      &:nth-child(2) {
+        top: 27%;
+        right: 12%;
+        width: 6%;
+        animation: polish 4.8s 0.25s infinite both;
+      }
+      &:nth-child(3) {
+        bottom: 5%;
+        left: 23%;
+        width: 3.4%;
+        animation-delay: -1.4s;
+      }
+      &:nth-child(4) {
+        right: 19%;
+        bottom: 19%;
+        width: 3%;
+        color: $color-blue;
+        animation-delay: -0.4s;
+      }
+    }
+  }
+  &[data-ready="true"] #{$self}__shine::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(var(--size) * 1.5);
+    border-radius: 50%;
+    background: repeating-conic-gradient(
+      $color-white 0deg 11deg,
+      transparent 11deg 30deg
+    );
+    mask-image: radial-gradient(
+      closest-side,
+      transparent 50%,
+      $color-white 76%,
+      transparent
+    );
+    opacity: 0;
+    animation: gleam 0.66s ease-out;
+    aspect-ratio: 1;
+    translate: -50% -50%;
+  }
+  &__dish {
+    position: relative;
+    display: grid;
+    width: var(--size);
+    height: var(--size);
+    border: 3px solid $color-ink;
+    border-radius: 50%;
+    background: $color-white url("assets/porcelain.svg") center / cover
+      no-repeat;
+    box-shadow:
+      0 0.23rem $color-line,
+      0 0.4rem $color-ink,
+      0.14rem 0.68rem rgb(17 43 84 / 19%),
+      0.23rem 0.7rem 0.65rem rgb(17 43 84 / 11%);
+    place-items: center;
+  }
+  &__empty {
+    width: 59%;
+    background: url("assets/table-crest.svg") center / contain no-repeat;
+    opacity: 0.81;
+    aspect-ratio: 1;
+  }
+  &__pieces,
+  &__food {
+    position: absolute;
+    inset: 9%;
+    display: grid;
+    place-items: center;
+    text-align: center;
+  }
+  &__food {
+    animation: served 0.52s cubic-bezier(0.23, 0.88, 0.3, 1.2) both;
+    svg {
+      position: absolute;
+      inset: 0;
+    }
+  }
+  &__pieces[data-count="2"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    #{$self}__piece {
+      width: 47%;
+    }
+  }
+  &__piece {
+    width: 55%;
+    animation: toss 0.45s cubic-bezier(0.22, 0.76, 0.22, 1.13) both;
+    aspect-ratio: 1;
+  }
+  &__mystery {
+    position: relative;
+    width: 64%;
+    svg {
+      filter: brightness(0) saturate(100%) invert(16%) sepia(19%)
+        saturate(2458%) hue-rotate(179deg);
+    }
+    span {
+      position: absolute;
+      inset: 0;
+      place-items: center;
+      display: grid;
+      font: 400 2rem $font-heading;
+      color: $color-white;
+    }
+  }
+  &__slots {
+    @include row;
+    position: absolute;
+    bottom: 6%;
+    i {
+      display: grid;
+      width: 1.6rem;
+      height: 1.6rem;
+      border: $border;
+      border-radius: 0.4rem;
+      background: $color-cream;
+      place-items: center;
+    }
+  }
+  &__tag {
+    @include tag;
+    position: absolute;
+    right: -14%;
+    bottom: 1%;
+    padding: 0.27rem 0.68rem;
+    font-size: 0.88rem;
+    transform: rotate(-7deg);
+    animation: var(--motion-stamp) 0.45s 0.16s ease-out backwards;
+  }
+  &_reward {
+    --size: clamp(12rem, min(23vw, 36dvh), 22rem);
+    #{$self}__shine i:nth-child(2) {
+      top: 15%;
+      right: 14%;
+      animation: var(--motion-shine) 2.6s infinite ease-in-out;
+    }
+    #{$self}__tag {
+      right: auto;
+      bottom: -5%;
+      left: 50%;
+      min-width: 94%;
+      transform: rotate(-4deg);
+      translate: -50% 0;
+    }
+  }
+  &__prize {
+    position: absolute;
+    top: 0;
+    right: -32%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 55%;
+    font-size: 0.84rem;
+    font-weight: 800;
+    line-height: 1.23;
+    background: $color-ink;
+    transform: rotate(12deg);
+    animation: prize 0.54s 0.18s ease-out backwards;
+    aspect-ratio: 1;
+    clip-path: polygon(
+      50% 0%,
+      59% 7%,
+      70% 3%,
+      76% 14%,
+      88% 14%,
+      89% 27%,
+      100% 34%,
+      95% 45%,
+      100% 56%,
+      92% 65%,
+      93% 78%,
+      80% 81%,
+      76% 94%,
+      64% 92%,
+      55% 100%,
+      45% 95%,
+      33% 99%,
+      27% 88%,
+      14% 87%,
+      13% 75%,
+      2% 69%,
+      6% 56%,
+      0 47%,
+      7% 37%,
+      5% 24%,
+      18% 20%,
+      23% 8%,
+      36% 11%
+    );
+    &::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      background: $color-yellow;
+      inset: 0.17rem;
+      clip-path: inherit;
+    }
+    b {
+      font: 400 calc(var(--size) * 0.126) $font-heading;
+      letter-spacing: -0.05em;
+    }
+  }
+
+  @media (width <= 53.99rem) {
+    --size: clamp(9rem, min(48vw, calc(var(--available) * 0.26)), 15rem);
+    &_reward {
+      --size: clamp(9rem, min(45vw, calc(var(--available) * 0.246)), 13rem);
+    }
+    &__tag {
+      font-size: 0.8rem;
+    }
+    &__prize {
+      font-size: 0.72rem;
+    }
+  }
+
+  &__pieces[data-count="3"] #{$self}__piece {
+    position: absolute;
+    top: 14%;
+    left: 8%;
+    width: 42%;
+    &:nth-child(2) {
+      left: 50%;
+    }
+    &:last-child {
+      top: 48%;
+      left: 29%;
+    }
+  }
+
+  @keyframes clink {
+    25% {
+      translate: 0 -2%;
+      rotate: 1deg;
+    }
+    65% {
+      translate: 0 1%;
+      rotate: -0.7deg;
+    }
+  }
+
+  @keyframes polish {
+    0%,
+    26%,
+    100% {
+      opacity: 0;
+      scale: 0;
+      rotate: -30deg;
+    }
+    11% {
+      opacity: 1;
+      scale: 1;
+      rotate: 0deg;
+    }
+    25% {
+      rotate: 28deg;
+    }
+  }
+
+  @keyframes gleam {
+    0% {
+      opacity: 0;
+      scale: 0.73;
+    }
+    33% {
+      opacity: 0.85;
+    }
+    100% {
+      opacity: 0;
+      scale: 1.17;
+      rotate: 14deg;
+    }
+  }
+
+  @keyframes toss {
+    0% {
+      opacity: 0;
+      transform: translateY(76%) rotate(25deg) scale(0.4);
+    }
+    60% {
+      opacity: 1;
+      transform: translateY(-12%) rotate(-8deg) scale(1.05);
+    }
+    100% {
+      transform: none;
+    }
+  }
+
+  @keyframes prize {
+    0% {
+      opacity: 0;
+      scale: 0.45;
+      rotate: -35deg;
+    }
+    63% {
+      opacity: 1;
+      scale: 1.09;
+      rotate: 5deg;
+    }
+  }
+
+  @keyframes served {
+    0% {
+      opacity: 0;
+      scale: 0.55;
+      rotate: -23deg;
+    }
+    60% {
+      scale: 1.07;
+      rotate: 4deg;
+    }
+    100% {
+      opacity: 1;
+      scale: 1;
+      rotate: 0deg;
+    }
+  }
+
+  @media (width <= 53.99rem) and (height < 47rem) {
+    --size: clamp(7rem, 20dvh, 9.1rem);
+    &_reward {
+      --size: clamp(7.1rem, 20dvh, 9rem);
+    }
+  }
+}

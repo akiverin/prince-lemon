@@ -1,0 +1,36 @@
+.root {
+  @include row($spacing-xs);
+  align-self: center;
+  justify-self: center;
+  padding: 0.2rem;
+  border: $border;
+  border-radius: $radius-full;
+  background: $color-white;
+  box-shadow: 0 0.09rem $color-ink;
+  output {
+    min-width: 6.9rem;
+    font-size: 0.94rem;
+    font-weight: 800;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  button {
+    @include click;
+    display: grid;
+    place-items: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    border-radius: 50%;
+    background: $color-yellow;
+    transition:
+      background 0.18s,
+      scale 0.18s;
+    &:disabled {
+      color: $color-muted;
+      background: $color-sky;
+    }
+    &:active:not(:disabled) {
+      scale: 0.88;
+    }
+  }
+}

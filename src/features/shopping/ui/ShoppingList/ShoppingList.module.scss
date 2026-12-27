@@ -1,0 +1,84 @@
+.root {
+  $self: &;
+  display: flex;
+  flex-direction: column;
+  gap: 0.54rem;
+  p {
+    font-size: 0.93rem;
+    color: $color-muted;
+  }
+  &__mode {
+    @include tabs;
+    margin-bottom: $spacing-xs;
+  }
+  &__menu {
+    display: grid;
+    gap: $spacing-sm;
+    padding-block: $spacing-sm;
+    animation: var(--motion-land) 0.25s ease-out;
+    > div {
+      @include row(0.75rem);
+      padding: 0.24rem $spacing-sm;
+      border-radius: $radius-md;
+      background: $color-sky;
+    }
+    svg {
+      width: 3.6rem;
+      height: 3.6rem;
+    }
+    p {
+      text-align: center;
+    }
+  }
+  > :where(button)[aria-pressed] {
+    @include row;
+    font-weight: 700;
+    > span {
+      display: grid;
+      width: 1.5rem;
+      height: 1.5rem;
+      border: $border;
+      border-radius: 0.5rem;
+      place-items: center;
+      svg {
+        animation: tick 0.28s ease-out;
+      }
+    }
+    > svg {
+      width: 2.7rem;
+      height: 2.7rem;
+    }
+  }
+
+  @keyframes tick {
+    0% {
+      opacity: 0;
+      rotate: -24deg;
+      scale: 0.7;
+    }
+    65% {
+      scale: 1.18;
+    }
+  }
+
+  > [aria-pressed="true"],
+  &__extras [aria-pressed="true"] {
+    color: $color-muted;
+    text-decoration: line-through;
+    span {
+      background: $color-cuke;
+    }
+  }
+  &__extras {
+    @include row(0.4rem);
+    flex-wrap: wrap;
+    :where(button) {
+      @include pill;
+      padding: 0.25rem 0.62rem;
+      font-size: 0.86rem;
+      &[aria-pressed="true"] {
+        background: $color-cuke;
+      }
+    }
+  }
+}

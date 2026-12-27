@@ -1,0 +1,147 @@
+.root {
+  $self: &;
+
+  @include sheet;
+  max-width: 39rem;
+  padding-top: 0;
+  p {
+    color: $color-muted;
+    text-align: center;
+  }
+  &__awning {
+    display: flex;
+    height: 2.1rem;
+    border-radius: 1.5rem 1.5rem 0 0;
+    margin: 0 -1.85rem -0.38rem;
+    overflow: hidden;
+    transform-origin: top;
+    animation: unfold 0.43s cubic-bezier(0.22, 0.78, 0.26, 1.28);
+    i {
+      flex: 1;
+      border-bottom: $border;
+      border-radius: 0 0 50% 50%;
+      background: $color-cream;
+      box-shadow: inset 0 -0.4rem 0 rgb(17 43 84 / 10%);
+      &:nth-child(odd) {
+        background: $color-blue;
+      }
+    }
+  }
+  &__tabs {
+    @include tabs;
+
+    :where(button) {
+      transition: background-color 0.18s;
+    }
+  }
+  &__section {
+    display: grid;
+    gap: 0.7rem;
+    h2 {
+      font-size: 1rem;
+    }
+  }
+  &__list {
+    display: grid;
+    gap: 0.8rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  &__tile {
+    @include click;
+    position: relative;
+    display: grid;
+    gap: 0.26rem;
+    padding-top: 0.35rem;
+    border: $border;
+    border-radius: $radius-md;
+    font-size: clamp(0.78rem, 3.6vw, 1rem);
+    letter-spacing: -0.025em;
+    background: $color-sky;
+    box-shadow: 0 0.16rem $color-ink;
+    animation: stock 0.32s ease-out backwards;
+    justify-items: center;
+
+    @for $i from 2 through 5 {
+      &:nth-child(#{$i}) {
+        animation-delay: ($i - 1) * 0.025s;
+      }
+    }
+
+    &:nth-child(n + 6) {
+      animation-delay: 0.12s;
+    }
+    &[data-upgrade="true"] {
+      background: $color-cream;
+    }
+    &[data-active="true"] {
+      border-color: $color-blue;
+      box-shadow: 0 0.16rem $color-blue;
+    }
+    > svg:first-child {
+      width: 65%;
+      height: auto;
+      filter: drop-shadow(0 0.15rem 0 rgb(17 43 84 / 14%));
+      transition: transform 0.24s cubic-bezier(0.16, 0.83, 0.28, 1.46);
+    }
+    &:is(:hover, :focus-visible) > svg:first-child {
+      transform: translateY(-5%) rotate(-7deg) scale(1.06);
+    }
+    > span {
+      position: absolute;
+      top: 0.32rem;
+      left: 0.32rem;
+      padding: 0.03rem 0.25rem;
+      border: 1px solid $color-ink;
+      border-radius: 0.32rem;
+      font-size: 0.73rem;
+      font-weight: 850;
+      background: $color-yellow;
+    }
+    svg:not(:first-child) {
+      position: absolute;
+      top: 0.32rem;
+      right: 0.32rem;
+    }
+    strong {
+      width: 100%;
+      padding: 0.32rem 0;
+      border-top: 1px solid $color-ink;
+      border-radius: 0 0 0.9rem 0.9rem;
+      background: $color-white;
+    }
+  }
+
+  @keyframes unfold {
+    from {
+      transform: scaleY(0.1);
+    }
+  }
+
+  @keyframes stock {
+    from {
+      opacity: 0;
+      translate: 0 0.55rem;
+      rotate: -3deg;
+    }
+  }
+
+  @media (width <= 53.99rem) {
+    &__awning {
+      margin-inline: -1rem;
+    }
+  }
+
+  @media (width <= 34rem) {
+    &__list {
+      gap: 0.7rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    &__tabs :where(button) {
+      gap: 0.22rem;
+      span {
+        width: 1.2rem;
+        height: 1.2rem;
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+.root {
+  $self: &;
+
+  @include sheet;
+  h1 span {
+    font-size: 0.7em;
+    color: $color-blue;
+  }
+  p {
+    color: $color-muted;
+  }
+  &__search {
+    @include row;
+    padding: 0.57rem 0.85rem;
+    border: $border;
+    border-radius: $radius-md;
+    background: $color-white;
+    &:focus-within {
+      outline: 3px solid $color-blue;
+      outline-offset: 3px;
+    }
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 0;
+      border: 0;
+      font: inherit;
+      color: inherit;
+      background: transparent;
+      outline: none;
+    }
+  }
+  &__tabs {
+    @include tabs;
+  }
+  &__filters {
+    @include row(0.4rem);
+    flex-wrap: wrap;
+    justify-content: center;
+    :where(button) {
+      padding: 0.35rem 0.7rem;
+      border: 1px solid $color-ink;
+      border-radius: $radius-full;
+      font-size: 0.92rem;
+      font-weight: 750;
+      transition: background-color 0.16s;
+      &[aria-pressed="true"] {
+        background: $color-yellow;
+      }
+    }
+  }
+  &__shelf,
+  &__recipes {
+    display: grid;
+    gap: 0.8rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    transform-origin: left top;
+    animation: leaf 0.32s ease-out;
+  }
+  &__shelf {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    :where(button) {
+      @include line;
+      position: relative;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-weight: 800;
+      svg {
+        width: 4.5rem;
+        height: 4.5rem;
+      }
+      svg:last-child:not(:first-child) {
+        position: absolute;
+        top: 0.4rem;
+        right: 0.4rem;
+        width: 1.4rem;
+        height: 1.4rem;
+        padding: 0.15rem;
+        border-radius: 50%;
+        color: $color-white;
+        background: $color-green;
+        animation: mark 0.28s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+      }
+      &[aria-pressed="true"] {
+        background: $color-cuke;
+      }
+    }
+  }
+  &__recipes {
+    &:empty {
+      display: none;
+    }
+  }
+  &__secret {
+    @include row(0.45rem);
+    justify-content: center;
+    padding: 0.6rem 0.84rem;
+    border: 2px dashed $color-line;
+    border-radius: $radius-md;
+    font-size: 0.91rem;
+    font-weight: 680;
+    color: $color-muted;
+    progress {
+      flex: 1;
+      min-width: 0;
+      height: 0.6rem;
+      border: none;
+      border-radius: $radius-full;
+      margin-left: $spacing-xs;
+      overflow: hidden;
+      accent-color: $color-blue;
+    }
+  }
+  &__recipe {
+    @include line;
+    > div:nth-child(2) {
+      flex: 1;
+    }
+    &[data-gold="true"] {
+      background: linear-gradient(
+        112deg,
+        $color-cream 25%,
+        $color-white 39%,
+        $color-cream 56%
+      );
+      #{$self}__icon::after {
+        @include glint;
+        top: -0.2rem;
+        right: -0.1rem;
+        width: 1rem;
+        color: $color-blue;
+        animation: mark 0.38s ease-out 0.22s backwards;
+      }
+    }
+    &:is(:hover, :focus-visible) #{$self}__icon svg {
+      transform: scale(1.08) rotate(-5deg);
+    }
+  }
+  &__icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 4.5rem;
+    aspect-ratio: 1;
+    svg {
+      transition: transform 0.23s ease-out;
+    }
+  }
+
+  @keyframes leaf {
+    from {
+      opacity: 0;
+      transform: perspective(60rem) rotateY(-7deg) translateX(0.55rem);
+    }
+  }
+
+  @keyframes mark {
+    from {
+      opacity: 0;
+      scale: 0.5;
+      rotate: -16deg;
+    }
+  }
+
+  @media (width < 25rem) {
+    &__filters :where(button) {
+      padding-inline: $spacing-sm;
+      font-size: 0.82rem;
+    }
+  }
+
+  @media (width <= 43rem) {
+    &__recipes {
+      grid-template-columns: 1fr;
+    }
+    &__shelf {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.6rem;
+      :where(button) {
+        padding-inline: $spacing-xs;
+        font-size: 0.83rem;
+        svg {
+          width: 3.6rem;
+          height: 3.6rem;
+        }
+      }
+    }
+  }
+}

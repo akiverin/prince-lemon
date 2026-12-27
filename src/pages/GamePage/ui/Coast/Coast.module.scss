@@ -1,0 +1,86 @@
+.root {
+  $self: &;
+
+  @include line;
+  padding: 0.45rem 1rem 0.45rem 0.45rem;
+  background: $color-cream;
+  > svg {
+    margin-left: auto;
+  }
+  &__view {
+    flex-shrink: 0;
+    width: 5rem;
+    height: 3.6rem;
+    border-radius: 0.62rem;
+    background: var(--scene-coast) left bottom / cover;
+  }
+  &[data-detail] {
+    display: grid;
+    gap: 1rem;
+    padding: 0;
+    border: 0;
+    text-align: center;
+    background: none;
+    box-shadow: none;
+    transform: none !important;
+    #{$self}__view {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2.4;
+    }
+    p {
+      text-wrap: balance;
+    }
+  }
+  &__cards {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-top: -3rem;
+    margin-bottom: 0.55rem;
+    perspective: 48rem;
+    > div {
+      display: grid;
+      width: 28%;
+      padding: 0.35rem;
+      border: $border;
+      border-radius: 0.9rem;
+      background: $color-white;
+      box-shadow: $shadow;
+      animation: debut 0.62s ease-out backwards;
+      justify-items: center;
+      &:first-child {
+        rotate: -7deg;
+        background: $color-sky;
+      }
+      &:nth-child(2) {
+        translate: 0 -8%;
+        background: $color-peas;
+        animation-delay: 0.13s;
+      }
+      &:last-child {
+        rotate: 7deg;
+        background: $color-cuke;
+        animation-delay: 0.26s;
+      }
+      svg {
+        aspect-ratio: 1;
+        height: auto;
+      }
+    }
+  }
+
+  @keyframes debut {
+    0% {
+      opacity: 0;
+      transform: rotateY(-110deg) translateY(42%);
+    }
+    72% {
+      transform: rotateY(12deg) translateY(-8%);
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}

@@ -1,0 +1,9 @@
+@forward "colors";
+@forward "spacing";
+@forward "radius";
+@use "colors" as *;
+
+$font-heading: "Dela Gothic One", sans-serif;
+$border: 2px solid $color-ink;
+$shadow: 0 0.25rem $color-ink;
+$desktop: 54rem;

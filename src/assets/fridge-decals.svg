@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <symbol id="stack" viewBox="0 0 64 48">
+      <g fill="#ffb22f" stroke-width="2.4" stroke="#112b54" stroke-linejoin="round">
+        <ellipse cx="32" cy="35" rx="30" ry="11" fill="#fffaf0"/>
+        <rect x="8" y="22" width="48" height="18" rx="9"/>
+        <rect x="8" y="15" width="48" height="18" rx="9"/>
+        <rect x="8" y="8" width="48" height="18" rx="9"/>
+        <ellipse cx="32" cy="12" rx="24" ry="9" fill="#ffdb80"/>
+        <path fill="#f17424" d="M21 10q4 -5 17 -3t8 7q-5 2 -5 10t-7 2v-7q0 -3 -5 -1t-5 -4Z"/>
+        <path d="m25 4 13 -2 3 8 -13 2Z" fill="#fff5a6" stroke-width="1.9"/>
+      </g>
+    </symbol>
+    <symbol id="crown" viewBox="0 0 64 48">
+      <g stroke="#112b54" stroke-width="2.7" stroke-linejoin="round">
+        <path fill="#ffda3c" d="M11 36 6 10l16 9L32 5l10 14 16 -9 -5 26Z"/>
+        <rect x="10" y="35" width="44" height="9" rx="4" fill="#ffaf2c"/>
+        <circle cx="6" cy="10" r="4" fill="#ff7851"/>
+        <circle cx="58" cy="10" r="4" fill="#ff7851"/>
+        <circle cx="32" cy="5" r="4" fill="#fffef9"/>
+        <path d="M27 24v5m10 -5v5" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="target" viewBox="0 0 64 48">
+      <g stroke="#112b54" stroke-width="2.5" stroke-linejoin="round">
+        <circle r="21" cx="29" cy="25" fill="#ef4d42"/>
+        <circle r="14" cx="29" cy="25" fill="#fffef9"/>
+        <circle r="6.5" cx="29" cy="25" fill="#ef4d42"/>
+        <path d="M29 25 55 6" stroke-width="3"/>
+        <path fill="#ffda3c" d="M44 15V8L54 1v6h8l-9 8Z"/>
+      </g>
+    </symbol>
+    <symbol id="album" viewBox="0 0 64 48">
+      <g stroke="#112b54" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="#2149ce" d="M3 9h58v34L32 46 3 43Z"/>
+        <path fill="#fffaf0" d="M6 3Q23 1 32 8Q42 1 58 3V36Q41 35 32 42Q22 35 6 36Z"/>
+        <path d="M32 8V42M13 25h10m-10 5h6M40 14h12m-12 6h10m-10 6h6"/>
+        <path fill="#ffda3c" d="M12 12q1 -6 8 -4t4 9q-4 5 -10 2t-2 -7Z"/>
+        <path d="M47 26v13l4 -3 4 3V26Z" fill="#ff6850" stroke-width="1.7"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>

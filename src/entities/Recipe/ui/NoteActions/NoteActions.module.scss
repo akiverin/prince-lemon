@@ -1,0 +1,75 @@
+.root {
+  display: grid;
+  gap: $spacing-sm;
+  min-width: 0;
+  container-type: inline-size;
+
+  &__bar {
+    display: grid;
+    gap: $spacing-sm;
+    grid-template-columns: minmax(0, 1fr) minmax(4rem, 0.72fr);
+    &:has(> :nth-child(3)) {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(3.3rem, 0.58fr);
+    }
+    :where(button) {
+      @include row(0.35rem);
+
+      @include click;
+      justify-content: center;
+      min-height: 2.75rem;
+      border: $border;
+      border-radius: $radius-md;
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: $color-ink;
+      background: $color-white;
+      box-shadow: 0 0.13rem $color-ink;
+      &:first-child {
+        background: $color-yellow;
+      }
+      &:active:not(:disabled) {
+        box-shadow: none;
+      }
+    }
+    [data-copied="true"] {
+      color: $color-green;
+      background: $color-cuke;
+      svg {
+        animation: var(--motion-stamp) 0.28s ease-out;
+      }
+    }
+  }
+  &__manual {
+    display: grid;
+    gap: $spacing-xs;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: $color-muted;
+    textarea {
+      width: 100%;
+      min-width: 0;
+      padding: $spacing-sm;
+      border: $border;
+      border-radius: $radius-sm;
+      font: inherit;
+      font-weight: 500;
+      color: $color-ink;
+      resize: vertical;
+      user-select: text;
+      background: $color-white;
+    }
+  }
+
+  @container (width < 25rem) {
+    &__bar:has(> :nth-child(3)) {
+      gap: 0.36rem;
+      button {
+        flex-direction: column;
+        gap: 0.16rem;
+        min-height: 3.4rem;
+        font-size: clamp(0.68rem, 3.82cqw, 0.86rem);
+        letter-spacing: -0.02em;
+      }
+    }
+  }
+}

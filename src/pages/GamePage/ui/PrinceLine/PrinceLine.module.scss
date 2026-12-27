@@ -1,0 +1,131 @@
+.root {
+  $self: &;
+
+  --prince: clamp(6.8rem, 9.8vw, 9.4rem);
+
+  @include row(0.85rem);
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+  width: min(92%, 33.5rem);
+  min-height: var(--prince);
+  font-size: clamp(1.02rem, 1.45vw, 1.26rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+
+  &__prince {
+    @include click;
+    flex-shrink: 0;
+    width: var(--prince);
+    height: var(--prince);
+    border-radius: 50%;
+    &:hover {
+      rotate: -4deg;
+    }
+    &:active {
+      scale: 0.93;
+    }
+  }
+  &__bubble {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.38rem;
+    min-height: 4.5rem;
+    padding: 0.86rem 1.1rem;
+    border: $border;
+    border-radius: 1.35rem;
+    text-align: left;
+    text-wrap: pretty;
+    background: $color-white;
+    box-shadow: 0.1rem 0.2rem $color-ink;
+    transform-origin: left center;
+    animation: speak 0.38s 0.1s backwards;
+    &::before {
+      content: "";
+      position: absolute;
+      top: 52%;
+      left: -0.53rem;
+      width: 0.88rem;
+      height: 0.88rem;
+      border-bottom: $border;
+      border-left: $border;
+      border-bottom-left-radius: 0.18rem;
+      background: inherit;
+      transform: rotate(45deg) skew(-15deg, -15deg);
+    }
+  }
+  &__order {
+    @include row(0.42rem);
+    font-size: 0.8em;
+    font-weight: 850;
+    color: $color-blue;
+    span,
+    em {
+      padding: 0.17em 0.55em;
+      border-radius: $radius-full;
+      color: $color-white;
+      background: $color-blue;
+    }
+    > :last-child {
+      margin-left: auto;
+      font-style: normal;
+      color: $color-ink;
+      background: $color-yellow;
+      &[data-met="true"] {
+        color: $color-green;
+        background: $color-cuke;
+        animation: var(--motion-stamp) 0.35s;
+      }
+      &[data-met="false"] {
+        color: $color-muted;
+        text-decoration: line-through;
+        background: $color-sky;
+      }
+    }
+  }
+  &__speech {
+    display: block;
+    animation: speak 0.26s;
+  }
+  &__bubble[data-long="true"] &__speech {
+    font-size: 0.88em;
+    font-weight: 720;
+  }
+
+  @keyframes speak {
+    0% {
+      opacity: 0;
+      transform: translateX(-0.4rem) scale(0.94);
+    }
+    72% {
+      transform: translateX(0.1rem) scale(1.02);
+    }
+  }
+
+  @media (width <= 53.99rem) {
+    --prince: clamp(5.4rem, min(26vw, 12dvh), 7.75rem);
+    gap: 0.64rem;
+    width: min(94%, 29rem);
+    font-size: clamp(0.93rem, 4.18vw, 1.16rem);
+    &__bubble {
+      gap: 0.27rem;
+      min-height: 4.18rem;
+      padding: 0.61rem 0.78rem;
+      border-radius: 1.12rem;
+    }
+    &__order {
+      font-size: 0.82em;
+    }
+  }
+
+  @media (width <= 22.5rem) or ((width <= 53.99rem) and (height < 44rem)) {
+    --prince: 4.95rem;
+    font-size: 0.88rem;
+    &__bubble {
+      padding: 0.48rem 0.6rem;
+    }
+  }
+}

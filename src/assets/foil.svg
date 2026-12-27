@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+ <defs>
+  <path id="spark" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14Z" fill="#fffef9"/>
+  <path id="ray" d="M180 180 155 -118H205Z" fill="white" opacity=".28"/>
+  <g id="rays"><use href="#ray"/><use href="#ray" transform="rotate(20 180 180)"/><use href="#ray" transform="rotate(40 180 180)"/></g>
+  <g id="fan"><use href="#rays"/><use href="#rays" transform="rotate(60 180 180)"/><use href="#rays" transform="rotate(120 180 180)"/></g>
+  <g id="constellation"><use href="#spark" x="55" y="87"/><use href="#spark" transform="translate(83 53) scale(.55)"/><use href="#spark" transform="translate(310 230) scale(.55)"/><circle cx="34" cy="102" r="2.5" fill="white"/><circle cx="98" cy="36" r="3" fill="white"/></g>
+ </defs>
+ <use href="#fan"/><use href="#fan" transform="rotate(180 180 180)"/>
+ <use href="#constellation"/><use href="#constellation" transform="rotate(180 180 180)"/>
+ <g stroke="white" stroke-width="1.6"><circle cx="180" cy="180" r="145" opacity=".53"/><circle cx="180" cy="180" r="152" stroke-dasharray="1 8" stroke-linecap="round"/></g>
+</svg>

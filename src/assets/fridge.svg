@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 534" fill="none" stroke="#112b54" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="tile" width="66" height="66" x="-12" y="4" patternUnits="userSpaceOnUse">
+      <rect width="66" height="66" fill="#b3d0fc" stroke="none"/>
+      <rect x="1.4" y="1.4" width="63" height="63" rx="5" fill="#e6f0ff" stroke="none"/>
+      <path d="M6 20v-8q0-6 6-6h11m6 0h2" stroke="#fff" stroke-width="3"/>
+      <path d="M33 13Q35 31 50 33Q35 34 33 53Q31 35 16 33Q31 31 33 13Z" fill="#cbdefd" stroke="none"/>
+    </pattern>
+    <pattern id="cloth" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 0H18V18H0Z" fill="#fffef9" stroke="none"/>
+      <path d="M4.5 0v18" stroke="#477cdd" stroke-width="9" opacity=".45"/>
+      <path d="M0 4.5h18" stroke="#477cdd" stroke-width="9" opacity=".45"/>
+    </pattern>
+    <linearGradient id="enamel" x1="0" y1="0.15" x2="1" y2=".95">
+      <stop stop-color="#f5fff7"/>
+      <stop offset=".28" stop-color="#daf9ed"/>
+      <stop offset=".68" stop-color="#bdeadd"/>
+      <stop offset="1" stop-color="#95d6cc"/>
+    </linearGradient>
+    <linearGradient id="lip" x2="1" y2="0">
+      <stop stop-color="#74c4b9"/>
+      <stop offset=".045" stop-color="#d4f5e6"/>
+      <stop offset=".48" stop-color="#c6e6d9"/>
+      <stop offset=".87" stop-color="#a6dfcf"/>
+      <stop offset=".97" stop-color="#6ebeb7"/>
+      <stop offset="1" stop-color="#5599a1"/>
+    </linearGradient>
+    <linearGradient id="side" x2="1" y2="0">
+      <stop stop-color="#478c9e"/>
+      <stop offset=".82" stop-color="#3b7d94"/>
+      <stop offset=".91" stop-color="#96cbbf"/>
+      <stop offset="1" stop-color="#76b9ae"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#628aab"/>
+      <stop offset=".15" stop-color="#e4f6ff"/>
+      <stop offset=".35" stop-color="#fff"/>
+      <stop offset=".49" stop-color="#fff"/>
+      <stop offset=".51" stop-color="#416b92"/>
+      <stop offset=".73" stop-color="#86b4cf"/>
+      <stop offset=".88" stop-color="#d5edfe"/>
+      <stop offset="1" stop-color="#7c9bb9"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="1" y2="0">
+      <stop stop-color="#7593a9"/>
+      <stop offset=".25" stop-color="#cbe8f5"/>
+      <stop offset=".45" stop-color="#fff"/>
+      <stop offset=".52" stop-color="#fff"/>
+      <stop offset=".53" stop-color="#739bb6"/>
+      <stop offset=".83" stop-color="#a6c4e4"/>
+      <stop offset="1" stop-color="#6d93b9"/>
+    </linearGradient>
+    <pattern id="vent" width="10" height="32" x="103" patternUnits="userSpaceOnUse" patternTransform="translate(0 476)">
+      <rect x="1" y="1" width="6" height="14" rx="3" fill="#193950" stroke="none"/>
+      <path d="M7 4v9q0 3 -5 3" stroke="#f4ffff" stroke-width="1.2"/>
+    </pattern>
+    <!-- Hand-lettered nameplate. Spaced like polished metal script. -->
+    <g id="signature" transform="translate(104 91) skewX(-15)">
+      <path d="M12 2V22C12 39 -7 32 2 25M1 8C-3 -5 20 1 32 0V23Q32 33 41 22"/>
+      <path d="M38 24L42 11L42 37M42 18C50 1 62 9 55 21Q51 29 44 24Q52 32 62 20"/>
+      <path d="M62 11V22C62 32 74 26 76 10V23Q76 31 83 23"/>
+      <path d="M84 10V26M85 18H97M97 10V23Q97 31 104 22"/>
+      <path d="M105 11V22C105 32 117 26 119 10V23Q119 28 126 25Q128 35 121 36"/>
+      <path d="M137 23C132 35 147 35 150 14L154 0Q160 -3 162 3L166 23Q167 32 174 22"/>
+      <path d="M174 11V22C174 32 186 26 188 10V23Q188 31 195 23"/>
+      <path d="M194 24Q198 30 202 10L208 26L217 10V23Q217 31 224 23"/>
+      <path d="M238 13C238 4 224 9 224 21S239 30 239 13C234 6 231 21 244 13"/>
+      <path d="M246 10V26M247 18H259M259 10V23Q259 31 269 20"/>
+    </g>
+    <g id="bloom" stroke-width="1.9">
+      <path fill="#fffef9" d="M-5 -7C-7 -19 7 -19 5 -7C16 -14 20 -1 9 2C19 9 7 18 2 8C0 19 -14 14 -8 5C-20 6 -19 -9 -5 -7Z"/>
+      <circle r="5" fill="#ffda3c"/>
+    </g>
+    <g id="hinge">
+      <rect x="354" width="15" height="38" rx="5" fill="url(#chrome)"/>
+      <path d="M355 9h13m-13 20h13" stroke-width="1.7"/>
+    </g>
+    <g id="leaf" stroke-width="2.2">
+      <path fill="#43b572" d="M0 0Q-7 -27 31 -34Q33 -3 0 0Z"/>
+      <path d="M0 0L21 -25M9 -11l13 -3M14 -16l1 -9" stroke-width="1.7"/>
+    </g>
+    <g id="fruit" stroke-width="2.4">
+      <path d="M-13 -7Q-13 -12 -8 -12C6 -22 24 -7 14 6Q14 11 9 11C-7 23 -24 5 -13 -7Z" fill="#ffda3c"/>
+      <path d="M-13 4Q-3 15 13 0Q10 9 4 10Q-8 14 -13 4Z" stroke="none" fill="#ffab23"/>
+      <path stroke="#fff" stroke-width="2.8" d="M-9 -4q3 -5 9 -5"/>
+    </g>
+  </defs>
+  <!-- Glazed tiles and warm floorboards -->
+  <rect width="440" height="534" fill="url(#tile)" stroke="none"/>
+  <path d="M0 449h440v85H0Z" stroke="none" fill="#ffdfa9"/>
+  <path d="M0 483h440M0 508h440M21 483l-17 25m427 -25 -12 -23M35 508l-13 27m385 -27 12 27" stroke="#ecac73" stroke-width="1.8"/>
+  <path d="M0 441h440v16H0Z" fill="#fff6de"/>
+  <ellipse fill="#cf8454" stroke="none" opacity=".5" cx="228" cy="512" rx="198" ry="13"/>
+  <!-- A wooden rail and hanging pot holder -->
+  <path d="M-4 100h72v12H-4Z" fill="#efae6b"/>
+  <circle cx="28" cy="106" r="4" fill="#ffda3c"/>
+  <g transform="rotate(-9 28 108)">
+    <path d="M22 129q6 -43 11 0" stroke-width="4"/>
+    <path d="M9 226v-68C8 114 49 118 48 147v26c7 -23 26 -13 17 3l-15 23v27Z" fill="#ff7963"/>
+    <path d="m12 163 35 36m-35 -56 35 36m-28 -47 25 25m-32 26 29 29m5 -68 -34 36m34 -16 -34 36m38 -17 -27 29" stroke="#ffc49d" stroke-width="2"/>
+    <path fill="#fff4d5" d="M6 211h47v16H6Z"/>
+    <use xlink:href="#bloom" transform="translate(30 168) scale(.72)"/>
+  </g>
+  <!-- Bakelite wall clock -->
+  <g transform="translate(411 174) rotate(3)" stroke-width="2.25">
+    <rect x="-25" y="-25" width="52" height="55" rx="14" fill="#7d4246"/>
+    <rect x="-27" y="-28" width="52" height="55" rx="14" fill="#ff634a"/>
+    <path d="M-21 -16q1 -8 11 -7" stroke="#fff3c3" stroke-width="2.3"/>
+    <circle r="20" fill="#fff9d9"/>
+    <path d="M0 -16v4M16 0h-4M0 16v-4M-16 0h4" stroke-width="2.9"/>
+    <path d="M8 -14l-1 2m7 4 -2 1m2 15 -2 -1m-4 7 -1 -2m-15 2 1 -2m-7 -4 2 -1m-2 -15 2 1m4 -7 1 2" stroke-width="1.6"/>
+    <path d="M-8 -5L0 0 9 -6" stroke-width="2.9"/>
+    <circle r="2.2" fill="#ffae21" stroke-width="1.3"/>
+  </g>
+  <!-- Lacquered side panel, leveling feet and metal ventilation grille -->
+  <path fill="#112b54" d="M96 491v18l6 6h22l6 -6v-18Zm210 0v18l6 6h22l6 -6v-18Z"/>
+  <path d="M100 506h25m185 0h25" stroke="#608091" stroke-width="4"/>
+  <path d="M72 416h296v60q0 23 -24 23H96q-24 0 -24 -23Z" fill="url(#side)" stroke-width="3.6"/>
+  <path d="M79 449H348v33q0 15 -17 15H96q-17 0 -17 -15Z" fill="url(#steel)" stroke-width="2.5"/>
+  <rect x="93" y="468" width="241" height="26" rx="9" fill="#a9c8d1" stroke="#526e82" stroke-width="1.6"/>
+  <path d="M101 476H326V494H101Z" fill="url(#vent)" stroke="none"/>
+  <path d="M70 120Q70 51 145 51H307Q379 51 379 124V430Q379 475 336 475H115Q70 475 70 429Z" fill="url(#side)" stroke-width="3.6"/>
+  <path d="M350 73Q372 88 372 130V389" stroke="#b5e4d7" stroke-width="3.2"/>
+  <path d="M348 98Q360 116 360 142V442" stroke="#20516a" stroke-width="6"/>
+  <!-- One-piece porcelain door and curved white reflections -->
+  <path d="M59 129Q59 51 131 51H286Q356 51 356 129V416Q356 466 304 466H109Q59 466 59 416Z" fill="url(#lip)" stroke-width="3.8"/>
+  <path d="M69 131Q69 63 128 63H282Q341 63 341 128V404Q341 452 296 452H112Q69 452 69 409Z" fill="url(#enamel)" stroke="none"/>
+  <path d="M72 174V127Q72 64 132 64H282Q333 64 339 111" stroke="#fffef9" stroke-width="6"/>
+  <path d="M84 99Q91 80 112 78M69 189V203M72 324v71" stroke="#fff" stroke-width="4"/>
+  <path d="M80 181V136Q80 75 132 75H167L81 264ZM80 287L190 75H213L80 328Z" stroke="none" fill="#fffef9" opacity=".28"/>
+  <path d="M347 204v211q0 42 -39 42H115" stroke="#589d9d" stroke-width="3.2"/>
+  <path d="M338 265v137q0 45 -41 45H180m-13 0h-18" stroke="#d6f7ec" stroke-width="2.6"/>
+  <path d="M80 417q3 21 29 21" stroke="#f0fff8" stroke-width="4"/>
+  <use xlink:href="#hinge" y="134"/>
+  <use xlink:href="#hinge" y="370"/>
+  <!-- Red enamel star, wings and chrome lettering -->
+  <g transform="translate(208 78)">
+    <path d="M-12 -1H-50l35 5h4M12 -1H50L15 4h-4" fill="url(#steel)" stroke-width="1.5"/>
+    <path d="M0 -11L3 -3L11 -3L5 2L7 10L0 5L-7 10L-5 2L-11 -3L-3 -3Z" fill="#ed4234" stroke-width="1.7"/>
+    <path d="M0 -8L0 1L-4 -1Z" fill="#ffb596" stroke="none"/>
+  </g>
+  <g transform="translate(16 0) scale(.81 1)">
+    <use xlink:href="#signature" y="2" stroke="#689396" stroke-width="5.6"/>
+    <use xlink:href="#signature" stroke="#112b54" stroke-width="5.2"/>
+    <use xlink:href="#signature" y="-.95" stroke="#d6edff" stroke-width="2.1"/>
+    <use xlink:href="#signature" y="-1.3" stroke="#fff" stroke-width=".85"/>
+  </g>
+  <path d="M201 134Q253 124 310 126Q252 128 201 134Z" fill="#d0e1f1" stroke="#335b71" stroke-width="1.4"/>
+  <!-- Projecting die-cast lever and round latch -->
+  <path d="M72 266h125q11 6 4 20l-83 3q-35 26 -48 -2Z" fill="#6da29f" stroke="none" opacity=".65"/>
+  <rect x="57" y="256" width="31" height="34" rx="8" fill="url(#chrome)" stroke-width="2.8"/>
+  <path d="M56 263h18m-18 20h18" stroke-width="1.6"/>
+  <circle cx="95" cy="272" r="24" fill="url(#steel)" stroke-width="3.1"/>
+  <circle cx="95" cy="272" r="18.5" fill="#315f82" stroke-width="2.4"/>
+  <path d="M92 257q18 0 36 3l68 -3q8 -1 9 8t-8 12l-74 4q-12 0 -23 5q-18 3 -20 -12t12 -17Z" fill="url(#steel)" stroke-width="2.7"/>
+  <path d="M115 269l77 -4m-78 9 77 -4" stroke="#315374" stroke-width="1.6"/>
+  <path d="M129 262l51 -2" stroke="#fff" stroke-width="2"/>
+  <circle cx="95" cy="272" r="10" fill="url(#chrome)" stroke-width="2"/>
+  <path d="M95 269v6" stroke-width="3"/>
+  <!-- A blue-checked cloth and red enamel tea kettle -->
+  <path d="M-5 378H50v115H-5" fill="#f19b60"/>
+  <path d="M-5 389H39v89H-5M31 398v69" stroke="#b55d3a" stroke-width="2"/>
+  <path d="M-3 357H56v20H-3" fill="#ffbe74"/>
+  <path d="M-4 362H51l4 68q-21 -9 -43 0H-5Z" fill="url(#cloth)"/>
+  <path d="M-4 422q30 -6 59 0" stroke="#2149ce" stroke-width="2"/>
+  <g transform="translate(13 333)">
+    <path d="M-18 -16Q-24 -53 3 -52Q29 -51 23 -13" stroke-width="8"/>
+    <path d="M-15 -39Q3 -60 19 -38" stroke="#d48349" stroke-width="4"/>
+    <path d="M18 0Q29 -2 30 -18L44 -24Q41 -2 24 14Z" fill="#f45042"/>
+    <path d="M30 -19l15 -6" stroke-width="4"/>
+    <path d="M-31 14Q-33 3 -17 -17H15Q42 16 23 26H-22Q-31 25 -31 14Z" fill="#ff6650"/>
+    <path d="M-25 22H25" stroke-width="4"/>
+    <g stroke="none" fill="#fff6cc">
+      <circle cx="-17" cy="7" r="4"/><circle cx="4" cy="7" r="4"/><circle cx="22" cy="7" r="4"/>
+      <circle cx="-7" cy="-4" r="4"/><circle cx="13" cy="-4" r="4"/>
+      <circle cx="-7" cy="17" r="4"/><circle cx="13" cy="17" r="4"/>
+    </g>
+    <path d="M-18 -17Q-3 -33 17 -17Z" fill="#e84933"/>
+    <rect x="-7" y="-29" width="13" height="6" rx="3" fill="#112b54"/>
+    <path d="M-18 -16H19" stroke-width="4"/>
+  </g>
+  <!-- Trailing lemon tree in a terracotta pot -->
+  <g stroke-width="2.6" transform="translate(-5 83)">
+    <path d="M410 375Q408 320 419 295M410 347Q417 330 432 329M413 326Q407 307 392 304"/>
+    <use xlink:href="#leaf" transform="translate(412 338) rotate(-89) scale(.88)"/>
+    <use xlink:href="#leaf" transform="translate(414 306) rotate(7) scale(.95)"/>
+    <use xlink:href="#leaf" transform="translate(404 312) rotate(-80) scale(.89)"/>
+    <use xlink:href="#leaf" transform="translate(414 318) rotate(42) scale(1.1)"/>
+    <use xlink:href="#leaf" transform="translate(414 356) rotate(12) scale(.87)"/>
+    <use xlink:href="#fruit" transform="translate(399 317) rotate(49) scale(.95)"/>
+    <use xlink:href="#fruit" transform="translate(433 331) rotate(63) scale(.79)"/>
+    <ellipse cx="405" cy="420" rx="36" ry="6" fill="#cf8454" stroke="none"/>
+    <path fill="#ff7658" d="M379 366h60l-9 45q-3 10 -22 10t-21 -10Z"/>
+    <path d="M398 411q-5 -13 -6 -33" stroke="#ffbd92" stroke-width="4"/>
+    <rect x="374" y="355" width="70" height="20" rx="6" fill="#ffab6a"/>
+    <path d="M382 361h28m5 0h3" stroke="#ffe1ac" stroke-width="3.4"/>
+    <path d="M385 389q25 15 50 0" stroke="#112b54" stroke-width="1.8"/>
+    <use xlink:href="#bloom" transform="translate(411 397) scale(.76)"/>
+  </g>
+</svg>

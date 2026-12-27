@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120" fill="#3463ca" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="spray">
+      <path d="M16 65Q17 96 56 102" fill="none" stroke="#3463ca" stroke-width="2"/>
+      <path d="M17 71Q7 60 18 50Q27 61 17 71ZM21 82Q26 79 23 69Q16 73 21 82ZM31 93Q16 99 10 88Q24 86 31 93ZM46 100Q32 114 24 101Q29 96 46 100ZM43 99Q37 89 32 90Q32 97 43 99ZM20 82Q9 82 6 69Q18 72 20 82Z"/>
+      <path d="M25 21Q26 33 35 34Q26 35 25 47Q23 35 15 34Q23 33 25 21Z"/>
+    </g>
+    <path id="crestPulp" d="M-1-6L-5.5-16Q0-19 5.5-16L1-6Z"/>
+  </defs>
+  <use xlink:href="#spray"/>
+  <use xlink:href="#spray" transform="translate(120) scale(-1 1)"/>
+  <g transform="translate(60 65) rotate(12)">
+    <circle r="24" fill="#fffef9" stroke="#3463ca" stroke-width="4.25"/>
+    <use xlink:href="#crestPulp"/>
+    <use xlink:href="#crestPulp" transform="rotate(45)"/>
+    <use xlink:href="#crestPulp" transform="rotate(90)"/>
+    <use xlink:href="#crestPulp" transform="rotate(135)"/>
+    <use xlink:href="#crestPulp" transform="rotate(180)"/>
+    <use xlink:href="#crestPulp" transform="rotate(225)"/>
+    <use xlink:href="#crestPulp" transform="rotate(270)"/>
+    <use xlink:href="#crestPulp" transform="rotate(315)"/>
+  </g>
+  <path d="M44 31 39 14 52 21 60 9 68 21 81 14 76 31Q60 25 44 31Z"/>
+  <path d="M45 36Q60 31 75 36" stroke="#3463ca" stroke-width="3.6" fill="none"/>
+  <circle cx="39" cy="14" r="3"/><circle cx="60" cy="9" r="3"/><circle cx="81" cy="14" r="3"/>
+  <path d="M60 16 64 22 60 26 56 22Z" fill="#fffef9"/>
+  <path d="M60 97 65 103 60 109 55 103Z"/>
+</svg>

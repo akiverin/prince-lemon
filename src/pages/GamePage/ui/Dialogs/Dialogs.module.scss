@@ -1,0 +1,138 @@
+.root {
+  $self: &;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  &__day {
+    padding: 0.7rem;
+    border-radius: $radius-sm;
+    font-weight: 800;
+    text-align: center;
+    background: $color-sky;
+  }
+  &__guide {
+    display: grid;
+    gap: 0.82rem;
+    text-wrap: pretty;
+    p:nth-child(3) {
+      padding: 0.78rem;
+      border-radius: $radius-sm;
+      background: $color-cream;
+    }
+  }
+  &__clue {
+    display: grid;
+    gap: 1.15rem;
+    text-align: center;
+    text-wrap: balance;
+    justify-items: center;
+    > svg {
+      width: 7rem;
+      height: 5.6rem;
+      animation: place 0.48s ease;
+    }
+    > strong {
+      @include pop;
+      padding: 1rem;
+      border-radius: 1rem;
+      font-size: 1.18rem;
+      background: $color-cream;
+    }
+  }
+  :where(button) {
+    @include line;
+    padding: 0.8rem;
+    font-weight: 750;
+    > :last-child {
+      margin-left: auto;
+    }
+    > b {
+      padding: 0.24rem 0.62rem;
+      border-radius: $radius-full;
+      font-size: 0.88rem;
+      color: $color-muted;
+      background: $color-sky;
+      transition: background-color 0.2s;
+    }
+    &[aria-pressed="true"] > b {
+      color: $color-green;
+      background: $color-cuke;
+    }
+    > [viewBox="0 0 100 100"] {
+      width: 3.4rem;
+      height: 3.4rem;
+    }
+  }
+  [data-place] {
+    position: relative;
+    isolation: isolate;
+    align-items: flex-end;
+    justify-content: center;
+    height: clamp(7rem, 21dvh, 12rem);
+    padding: 0.58rem;
+    overflow: hidden;
+    animation: place 0.36s ease-out backwards;
+    &:nth-child(2) {
+      animation-delay: 0.05s;
+    }
+    &:nth-child(3) {
+      animation-delay: 0.1s;
+    }
+    &[aria-pressed="true"] {
+      border-color: $color-blue;
+      box-shadow: 0 0.2rem $color-blue;
+      #{$self}__caption {
+        color: $color-white;
+        background: $color-blue;
+      }
+    }
+    &[data-locked="true"] #{$self}__postcard {
+      opacity: 0.72;
+    }
+    &:hover #{$self}__postcard,
+    &:focus-visible #{$self}__postcard {
+      background-image: var(--preview);
+      transform: scale(1.035);
+    }
+  }
+  &__postcard {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: var(--picture) center 40% / cover no-repeat $color-sky;
+    transition: transform 0.45s cubic-bezier(0.2, 0.78, 0.22, 1);
+  }
+  &__caption {
+    @include pill;
+    gap: 0.42rem;
+    padding: 0.4rem 0.8rem;
+    margin-right: auto;
+    font-size: clamp(0.88rem, 3.7vw, 1.04rem);
+    box-shadow: 0 0.12rem $color-ink;
+    b {
+      padding: 0.17rem 0.54rem;
+      border-radius: $radius-full;
+      font-size: 0.9em;
+      background: $color-yellow;
+    }
+  }
+
+  @keyframes place {
+    from {
+      opacity: 0;
+      translate: 0 0.65rem;
+    }
+  }
+  [data-place="coast"] {
+    --picture: var(--still-coast);
+    --preview: var(--scene-coast);
+  }
+  [data-place="garden"] {
+    --picture: var(--still-garden);
+    --preview: var(--scene-garden);
+  }
+  [data-place="roof"] {
+    --picture: var(--still-roof);
+    --preview: var(--scene-roof);
+  }
+}

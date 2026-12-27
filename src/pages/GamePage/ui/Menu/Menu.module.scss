@@ -1,0 +1,137 @@
+.root {
+  $self: &;
+
+  @include sheet;
+  max-width: 39rem;
+  margin-top: 5rem;
+  &__banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    margin-top: -5.4rem;
+    svg {
+      width: 6rem;
+      height: 4.8rem;
+    }
+    span {
+      @include tag;
+      margin-top: -0.5rem;
+    }
+  }
+  &__stats {
+    @include row;
+    justify-content: space-around;
+    padding: 0.85rem 0.45rem;
+    border-radius: $radius-md;
+    background: $color-sky;
+    &[data-perfect="true"] {
+      background: $color-cream;
+    }
+    div {
+      display: grid;
+      font-size: 0.83rem;
+      font-weight: 650;
+      text-align: center;
+    }
+    strong {
+      font-size: clamp(1.14rem, 5vw, 1.45rem);
+      letter-spacing: -0.05em;
+      animation: press 0.42s cubic-bezier(0.22, 0.89, 0.32, 1.24) 0.42s
+        backwards;
+    }
+  }
+  &__meal {
+    @include line;
+    padding-block: 0.32rem;
+    animation: serve 0.38s ease-out backwards;
+    &:nth-of-type(2) {
+      animation-delay: 0.08s;
+    }
+    &:nth-of-type(3) {
+      animation-delay: 0.16s;
+    }
+    > svg:first-child {
+      width: 3.65rem;
+      height: 3.65rem;
+      transition: transform 0.24s ease;
+    }
+    &:is(:hover, :focus-visible) > svg:first-child {
+      transform: rotate(-5deg) scale(1.1);
+    }
+    strong {
+      flex: 1;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    b {
+      color: $color-blue;
+    }
+  }
+  &__stamp {
+    @include tag;
+    align-self: center;
+    gap: 0.5rem;
+    transform: rotate(-2deg);
+    animation: press 0.48s cubic-bezier(0.2, 0.8, 0.32, 1.35) both;
+    svg {
+      width: 1.6rem;
+      height: 1.6rem;
+      animation: roll 0.63s ease-out both;
+    }
+  }
+  &__awards {
+    @include row;
+    align-self: center;
+    font-weight: 800;
+    color: $color-blue;
+  }
+
+  @media (width <= 53.99rem) {
+    margin-top: 5rem;
+    &__banner {
+      margin-top: -4.6rem;
+    }
+    &__meal {
+      gap: 0.45rem;
+    }
+  }
+
+  @keyframes serve {
+    0% {
+      opacity: 0;
+      translate: -0.85rem 0;
+      rotate: -2deg;
+    }
+    70% {
+      translate: 0.15rem 0;
+    }
+  }
+
+  @keyframes press {
+    from {
+      opacity: 0;
+      scale: 1.35;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+
+  @keyframes roll {
+    from {
+      transform: translateX(-1rem) rotate(-160deg);
+    }
+    to {
+      transform: translateX(0) rotate(0);
+    }
+  }
+
+  @media (width < 24rem) {
+    &__stamp {
+      padding: 0.4rem 0.55rem;
+      font-size: 0.85rem;
+    }
+  }
+}

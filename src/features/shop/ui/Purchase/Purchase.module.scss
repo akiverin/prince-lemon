@@ -1,0 +1,51 @@
+.root {
+  $self: &;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  p {
+    color: $color-muted;
+    text-align: center;
+  }
+  &__upgrade {
+    @include row(1.35rem);
+
+    @include cloth;
+    justify-content: center;
+    padding: 1.45rem 0.9rem 1.8rem;
+    border-radius: $radius-md;
+    button {
+      width: min(38%, 8rem);
+      rotate: -7deg;
+      animation: deal 0.45s cubic-bezier(0.24, 0.87, 0.32, 1.23) backwards;
+      &:last-child:not(:first-child) {
+        rotate: 7deg;
+        animation-delay: 0.13s;
+      }
+    }
+    > svg {
+      animation: guide 0.4s ease-out 0.1s backwards;
+    }
+  }
+
+  @keyframes deal {
+    from {
+      opacity: 0;
+      transform: perspective(30rem) translateY(1rem) rotateY(-80deg);
+    }
+  }
+
+  @keyframes guide {
+    from {
+      opacity: 0;
+      translate: -0.4rem 0;
+    }
+  }
+
+  @media (width < 24rem) {
+    &__upgrade {
+      gap: $spacing-sm;
+      padding-inline: $spacing-sm;
+    }
+  }
+}

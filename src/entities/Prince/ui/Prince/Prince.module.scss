@@ -1,0 +1,276 @@
+.root {
+  $self: &;
+
+  overflow: visible;
+  pointer-events: none;
+  filter: drop-shadow(0 0.15rem rgb(17 43 84 / 16%));
+
+  &__pose,
+  &__body {
+    transform-origin: 100px 184px;
+  }
+  &__body {
+    animation: breathe 3.25s ease-in-out infinite;
+  }
+  &__head {
+    transform-origin: 100px 147px;
+    animation: consider 6s ease-in-out infinite;
+  }
+  &__leaf {
+    transform-origin: 102px 54px;
+    animation: flutter 3.25s ease-in-out infinite;
+  }
+  &__eyes,
+  &__mouth,
+  &__shadow,
+  &__mark,
+  &__spark,
+  &__heart {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  &__eyes {
+    animation: blink 4.75s ease-in infinite;
+  }
+  &__mouth {
+    animation: chatter 0.18s ease-in-out 3;
+  }
+  &__shadow {
+    animation: breathe 3.25s reverse infinite;
+  }
+  &__crown {
+    transform-origin: 74px 55px;
+    animation: bob 0.74s 0.07s;
+  }
+  &__spoon {
+    transform-origin: 153px 141px;
+    animation: point 5.9s ease-in-out infinite;
+  }
+  &__hand {
+    transform-origin: 44px 151px;
+  }
+  &__mark {
+    animation: var(--motion-stamp) 0.4s ease-in-out;
+  }
+  &__spark {
+    animation: var(--motion-shine) 2s ease-in-out infinite;
+  }
+  &__heart {
+    animation: pulse 1.65s ease-in-out infinite;
+    &:last-child {
+      animation-delay: -0.53s;
+    }
+  }
+  &[data-mood="order"] #{$self}__hand {
+    animation: wave 0.38s ease-in-out 3 alternate;
+  }
+  &[data-mood="puzzled"] {
+    #{$self}__head {
+      rotate: -11deg;
+    }
+    #{$self}__pose {
+      animation: shake 0.48s;
+    }
+    #{$self}__spoon {
+      rotate: 14deg;
+    }
+    #{$self}__crown {
+      rotate: -12deg;
+    }
+  }
+  &[data-mood="thinking"] {
+    #{$self}__face {
+      translate: 3px 2px;
+    }
+    #{$self}__head {
+      rotate: 7deg;
+    }
+    #{$self}__spoon {
+      rotate: -10deg;
+    }
+  }
+  &[data-mood="cooking"] {
+    #{$self}__spoon {
+      animation: whip 0.31s ease-in-out infinite alternate;
+    }
+    #{$self}__head {
+      animation: nod 0.42s ease-in-out infinite;
+    }
+  }
+  &[data-mood="excited"],
+  &[data-mood="feast"],
+  &[data-mood="wink"],
+  &[data-mood="surprise"] {
+    #{$self}__pose {
+      animation: leap 0.66s ease-in-out;
+    }
+    #{$self}__hand {
+      animation: wave 0.4s ease-in-out 4 alternate;
+    }
+    #{$self}__crown {
+      animation: pop-crown 0.79s ease-in-out;
+    }
+  }
+  &[data-mood="feast"] #{$self}__spoon {
+    animation: taste 1.1s ease-in-out;
+  }
+  &[data-mood="wink"] #{$self}__head {
+    rotate: -7deg;
+  }
+
+  @keyframes wave {
+    50% {
+      transform: rotate(48deg) translate(-1px, -7px);
+    }
+    100% {
+      transform: rotate(18deg);
+    }
+  }
+
+  @keyframes breathe {
+    50% {
+      transform: scale(1.022, 0.976);
+    }
+  }
+
+  @keyframes consider {
+    22%,
+    31% {
+      transform: rotate(4deg);
+    }
+    68%,
+    79% {
+      transform: rotate(-3deg);
+    }
+  }
+
+  @keyframes nod {
+    50% {
+      transform: translateY(6px) rotate(6deg);
+    }
+  }
+
+  @keyframes point {
+    0%,
+    72%,
+    100% {
+      transform: none;
+    }
+    81% {
+      transform: rotate(11deg);
+    }
+    86% {
+      transform: rotate(-6deg);
+    }
+    91% {
+      transform: rotate(8deg);
+    }
+  }
+
+  @keyframes blink {
+    0%,
+    35%,
+    39%,
+    80%,
+    84%,
+    87%,
+    91%,
+    100% {
+      scale: 1;
+    }
+    37%,
+    82%,
+    89% {
+      scale: 1 0.09;
+    }
+  }
+
+  @keyframes flutter {
+    50% {
+      transform: rotate(-9deg);
+    }
+  }
+
+  @keyframes bob {
+    40% {
+      transform: translateY(-9px) rotate(-14deg);
+    }
+    75% {
+      transform: rotate(7deg);
+    }
+  }
+
+  @keyframes chatter {
+    50% {
+      scale: 0.66 1.36;
+      translate: 0 1px;
+    }
+  }
+
+  @keyframes pulse {
+    0%,
+    100% {
+      scale: 0.83;
+      rotate: 5deg;
+    }
+    40% {
+      scale: 1.08;
+      rotate: -6deg;
+      translate: 0 -5px;
+    }
+  }
+
+  @keyframes shake {
+    23%,
+    69% {
+      transform: rotate(5deg);
+    }
+    48%,
+    87% {
+      transform: rotate(-4deg);
+    }
+  }
+
+  @keyframes whip {
+    from {
+      transform: rotate(-10deg);
+    }
+    to {
+      transform: translateY(12px) rotate(43deg);
+    }
+  }
+
+  @keyframes pop-crown {
+    43% {
+      transform: translate(0, -17px) rotate(14deg);
+    }
+    68% {
+      transform: rotate(-10deg);
+    }
+    81% {
+      transform: translateY(-5px) rotate(5deg);
+    }
+  }
+
+  @keyframes leap {
+    15% {
+      transform: scale(1.08, 0.87);
+    }
+    44% {
+      transform: translateY(-15px) rotate(-7deg) scale(0.95, 1.05);
+    }
+    69% {
+      transform: scale(1.06, 0.93);
+    }
+    86% {
+      transform: rotate(3deg);
+    }
+  }
+
+  @keyframes taste {
+    35%,
+    59% {
+      transform: translate(-7px, 12px) rotate(-77deg);
+    }
+  }
+}

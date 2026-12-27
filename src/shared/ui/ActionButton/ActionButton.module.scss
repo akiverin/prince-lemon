@@ -1,0 +1,58 @@
+.root {
+  $self: &;
+
+  @include click;
+
+  @include row;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.6rem;
+  padding: 0.8rem 1.15rem;
+  border: $border;
+  border-radius: 1.2rem;
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: $color-white;
+  letter-spacing: -0.02em;
+  background: $color-blue;
+  box-shadow: $shadow;
+  > span:first-child {
+    flex: 1;
+  }
+  b {
+    @include row(0.7rem);
+    padding-left: 1rem;
+    border-left: 2px solid rgb(255 255 255 / 34%);
+  }
+  &_secondary {
+    color: $color-ink;
+    background: $color-white;
+    b {
+      border-color: $color-line;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      box-shadow: 0 0.38rem $color-ink;
+      b > span {
+        animation: var(--motion-stamp) 0.36s ease-out;
+      }
+    }
+  }
+
+  @media (width <= 53.99rem) and (height <= 45rem) {
+    min-height: 2.92rem;
+    padding: 0.56rem 1rem;
+    font-size: 1.05rem;
+  }
+  &:disabled {
+    border-color: $color-muted;
+    color: $color-muted;
+    background: $color-sky;
+    box-shadow: 0 0.18rem $color-muted;
+  }
+  &:active:not(:disabled) {
+    box-shadow: 0 0.1rem $color-ink;
+  }
+}

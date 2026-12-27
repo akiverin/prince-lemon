@@ -1,0 +1,241 @@
+.root {
+  $self: &;
+  display: grid;
+  gap: clamp(1rem, 2.7dvh, 1.8rem);
+  width: 100%;
+  padding: 1rem 0 2.5rem;
+  place-items: center;
+  &__heading {
+    @include row(0.55rem);
+    justify-content: center;
+    h1 {
+      font-size: clamp(1.05rem, 4.55vw, 1.68rem);
+    }
+  }
+  &__gift {
+    display: grid;
+    align-self: center;
+    gap: 0.75rem;
+    font-weight: 750;
+    span {
+      @include row(0.34rem);
+      justify-content: center;
+      [data-filled] {
+        display: block;
+        width: 3.55rem;
+        height: 0.8rem;
+        border: $border;
+        border-radius: $radius-full;
+        background: $color-sky;
+        &[data-filled="true"] {
+          background: $color-yellow;
+          animation: var(--motion-land) 0.43s ease;
+        }
+      }
+    }
+  }
+  &__sticker {
+    @include row(0.6rem);
+
+    @include click;
+    justify-content: center;
+    font-size: clamp(0.88rem, 3.62vw, 1rem);
+    font-weight: 800;
+    color: $color-blue;
+    text-align: left;
+    > span {
+      flex-shrink: 0;
+      width: 3.65rem;
+      height: 2.95rem;
+      rotate: -12deg;
+      filter: drop-shadow(0 0.12rem $color-ink);
+      animation: var(--motion-stamp) 0.46s 0.38s ease-out backwards;
+    }
+  }
+  &__confetti {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    i {
+      position: absolute;
+      top: 0;
+      width: 0.56rem;
+      height: 1rem;
+      border: 1px solid $color-ink;
+      border-radius: 0.19rem;
+      background: $color-yellow;
+      opacity: 0;
+      animation: confetti 1.35s cubic-bezier(0.13, 0.45, 0.51, 0.86) backwards;
+      &:nth-child(3n) {
+        background: $color-blue;
+      }
+      &:nth-child(4n) {
+        border-radius: 50%;
+        background: $color-tom;
+      }
+      &:nth-child(5n) {
+        background: $color-cuke;
+      }
+
+      @for $i from 1 through 30 {
+        &:nth-child(#{$i}) {
+          left: 1% + (($i * 37) % 97) * 1%;
+          animation-duration: 1s + (($i * 7) % 11) * 0.08s;
+          animation-delay: (($i * 83) % 470) * 1ms;
+        }
+      }
+    }
+  }
+
+  @keyframes confetti {
+    0% {
+      opacity: 0;
+      transform: translate(0, -1rem) rotate(0deg);
+    }
+    12% {
+      opacity: 1;
+    }
+    67% {
+      opacity: 1;
+      transform: translate(-2rem, 27dvh) rotate(280deg) rotateY(360deg);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(1rem, 55dvh) rotate(562deg) rotateY(540deg);
+    }
+  }
+
+  @keyframes reveal {
+    0% {
+      opacity: 0;
+      transform: translateY(22%) rotateY(98deg) rotate(9deg);
+    }
+    65% {
+      opacity: 1;
+      transform: translateY(-4%) rotateY(-8deg) rotate(-3deg);
+    }
+    100% {
+      transform: none;
+    }
+  }
+
+  @keyframes collect {
+    0% {
+      opacity: 1;
+      transform: none;
+    }
+    48% {
+      opacity: 1;
+      transform: translateY(-9%) scale(1.09) rotate(-5deg);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(28%) scale(0.28) rotate(16deg);
+    }
+  }
+  &__choices {
+    display: grid;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.3rem 0 0.5rem;
+    perspective: 60rem;
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
+    > button {
+      transition:
+        opacity 0.26s ease,
+        scale 0.26s ease;
+      animation: reveal 0.56s 0.09s ease-out backwards;
+      &:nth-child(2) {
+        animation-delay: 0.22s;
+      }
+    }
+    &[data-taking="true"] {
+      [aria-pressed="true"] {
+        animation: collect 0.53s ease-in-out both;
+      }
+      [aria-pressed="false"] {
+        opacity: 0.28;
+        scale: 0.92;
+      }
+    }
+    &:has(> :only-child) {
+      align-self: center;
+      width: 55%;
+    }
+  }
+  &__cover {
+    padding: 0.45rem;
+    border-radius: $radius-sm;
+    background: $color-yellow;
+  }
+  &__breakdown {
+    font-size: 0.94rem;
+    font-weight: 750;
+    color: $color-muted;
+    white-space: pre-wrap;
+  }
+
+  @media (width <= 53.99rem) {
+    gap: 0.65rem;
+    padding: 0.5rem 0 1.92rem;
+    &__sticker > span {
+      width: 2.6rem;
+      height: 2.12rem;
+    }
+    &__breakdown {
+      font-size: 0.8rem;
+    }
+    &__choices {
+      gap: 0.9rem;
+    }
+  }
+
+  @media (min-width: $desktop) and (height <= 48rem) {
+    padding: 1.4rem 0 2.75rem;
+    &__choices {
+      align-self: center;
+      max-width: 26rem;
+    }
+  }
+
+  @media (min-width: $desktop) {
+    padding: 1.4rem 0 2.75rem;
+    &__choices {
+      align-self: center;
+      max-width: 28rem;
+    }
+  }
+
+  @media (min-width: $desktop) and (height <= 50rem) {
+    &__choices {
+      max-width: 25rem;
+    }
+    &__cover {
+      padding: 0.2rem;
+    }
+  }
+
+  @media (width <= 53.99rem) and (height <= 45rem) {
+    gap: 0.28rem;
+    padding: 0.25rem 0 1.7rem;
+    &__choices {
+      padding-block: 0.12rem 0.3rem;
+    }
+    &__sticker > span {
+      height: 1.85rem;
+    }
+    &__breakdown {
+      font-size: 0.72rem;
+    }
+  }
+
+  @media (width <= 53.99rem) and (height <= 41rem) {
+    padding-bottom: 1.4rem;
+    &__choices {
+      gap: 0.7rem;
+    }
+  }
+}

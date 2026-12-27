@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<g id="meal-saladTom">
+    <path d="M-10 -7L0 -12L11 -7V6L2 12L-10 8Z" fill="#ff593f" stroke="#112b54" stroke-width="2"/>
+    <path d="M2 -1L11 -7V6L2 12Z" fill="#d13523" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-10 -7L0 -12L11 -7L2 -1Z" fill="#ff9367" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-6 1v2M-1 3v1M0 -7h1" fill="none" stroke="#ffe18f" stroke-width="2.5"/>
+</g>
+<g id="meal-saladCuke">
+    <path d="M-10 -7L0 -12L11 -7V6L2 12L-10 8Z" fill="#a5d957" stroke="#112b54" stroke-width="2"/>
+    <path d="M2 -1L11 -7V6L2 12Z" fill="#409c51" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-10 -7L0 -12L11 -7L2 -1Z" fill="#f3ffb8" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-6 1v2" fill="none" stroke="#fffef7" stroke-width="2.5"/>
+</g>
+<g id="meal-yolk">
+    <ellipse cx="0" cy="0" rx="15" ry="14.5" fill="#ffab18" stroke="#112b54" stroke-width="2.3"/>
+    <ellipse cx="-2" cy="-2" rx="11.8" ry="11.2" fill="#ffda3c"/>
+    <path d="M-10 -4Q-9 -8 -5 -9M0 -10h1" fill="none" stroke="#fffef7" stroke-width="3.4"/>
+</g>
+<g id="meal-sprig">
+    <path d="M-2 2Q-11 0 -8 -7Q-2 -7 0 -2Q1 -8 7 -8Q8 0 2 1L1 5L-1 5Z" fill="#338451"/>
+</g>
+<g id="meal-herb">
+    <path d="M0 0C-3 -16 6 -23 24 -24Q25 -3 0 0Z" fill="#45ad62" stroke="#112b54" stroke-width="1.7"/>
+    <path d="M0 0Q6 -10 17 -18M8 -10L8 -16M11 -13L17 -12" fill="none" stroke="#112b54" stroke-width="1.4"/>
+</g>
+<g id="meal-leaves">
+    <g transform="translate(0 0) rotate(-84) scale(0.81)"><use xlink:href="#meal-herb" transform="translate(0 0)"/></g>
+    <use xlink:href="#meal-herb" transform="translate(0 0)"/>
+</g>
+<g id="meal-sun">
+    <circle cx="0" cy="0" r="19" fill="#ffda3c" stroke="#112b54" stroke-width="1.9"/>
+    <circle cx="0" cy="0" r="16" fill="#fff9d9"/>
+    <g transform="translate(0 0) rotate(0) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(45) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(90) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(135) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(180) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(225) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(270) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g><g transform="translate(0 0) rotate(315) scale(1)"><path d="M-1 -3L-5 -12Q-6 -14 -3 -14Q0 -15 3 -14Q6 -14 5 -12L1 -3Q0 -1 -1 -3Z" fill="#ffc42a"/></g>
+    <path d="M1 -11L1 -9M-10 1L-9 0M6 7L8 9" fill="none" stroke="#fffef7" stroke-width="1.6"/>
+</g>
+<g id="meal-sliceTom">
+    <circle cx="0" cy="1" r="15" fill="#d83b26" stroke="#112b54" stroke-width="1.9"/>
+    <circle cx="0" cy="-1.5" r="14.5" fill="#ff5c40" stroke="#112b54" stroke-width="1.75"/>
+    <path d="M-2 -3Q-7 -14 -11 -5Q-14 5 -2 1Q6 10 10 2Q12 -6 5 -9Q2 -9 -2 -3" fill="#d83b26"/>
+    <path d="M-1 -2L-3 -9M2 -1L9 -6M-2 -1L-4 7" fill="none" stroke="#ffab71" stroke-width="2.5"/>
+    <path d="M-8 -5l-1 1m3 2 -2 1m14 1 1 -1m-3 4 2 1" fill="none" stroke="#ffdf91" stroke-width="1.8"/>
+    <path d="M-10 -9Q-8 -12 -5 -12" fill="none" stroke="#ffe8c8" stroke-width="2"/>
+</g>
+<g id="meal-sliceCuke">
+    <ellipse cx="0" cy="2" rx="14" ry="13" fill="#2d9948" stroke="#112b54" stroke-width="1.75"/>
+    <ellipse cx="0" cy="-1" rx="14" ry="12.8" fill="#91d365" stroke="#112b54" stroke-width="1.6"/>
+    <ellipse cx="0" cy="-1" rx="10.5" ry="9.5" fill="#ebf4a0"/>
+    <path d="M0 -4v-3M-4 0l-2 2M3 0l3 1" fill="none" stroke="#83b958" stroke-width="2.2"/>
+</g>
+<g id="meal-pea">
+    <path d="M-11 0C-13 -9 -1 -13 4 -10L11 -11L9 -5C16 6 6 13 -4 11Q-13 9 -11 0Z" fill="#ffbf61" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-8 6Q5 10 10 -3Q13 4 6 8Q-1 13 -8 6" fill="#ee9139"/>
+    <path d="M-7 -3Q-5 -7 -1 -7" fill="none" stroke="#fff4bf" stroke-width="2.6"/>
+    <path d="M6 -3Q0 -1 2 3" fill="none" stroke="#c16d24" stroke-width="1.6"/>
+</g>
+<g id="meal-butter">
+    <path d="M-12 1L-1 -5L12 0V5L0 10L-12 5Z" fill="#ffac29" stroke="#112b54" stroke-width="1.7"/>
+    <path d="M-12 0L-1 -6L12 0L0 5Z" fill="#ffda3c" stroke="#112b54" stroke-width="1.7"/>
+    <path d="M-6 -1L-1 -3" fill="none" stroke="#fffef7" stroke-width="1.6"/>
+</g>
+<g id="meal-loaf">
+    <path d="M-29 -10C-43 -18 -33 -37 -5 -37C23 -39 41 -30 34 -14L28 -8L28 28Q28 35 23 35H-23Q-29 35 -29 30Z" fill="#e7903b" stroke="#112b54" stroke-width="2.6"/>
+    <path d="M-25 -25C-21 -32 18 -34 25 -26Q34 -19 22 -13L22 25Q22 28 19 28H-19Q-23 28 -23 24V-14Q-31 -17 -25 -25Z" fill="#ffeab4"/>
+    <path d="M-14 -19l2 -2m-4 10 2 -1M13 16l1 -1m-4 7 1 -1M5 -25h2M-16 18l3 2M4 -3l2 2M17 -13l2 -2" fill="none" stroke="#e6ae5f" stroke-width="2.9"/>
+    <path d="M-23 -22Q-21 -27 -11 -27" fill="none" stroke="#fffef7" stroke-width="3.8"/>
+</g>
+<g id="meal-tuber">
+    <path d="M-27 -7C-26 -21 -11 -26 2 -20Q22 -20 26 -6C32 10 13 21 3 20C-18 27 -32 11 -27 -7Z" fill="#eca659" stroke="#112b54" stroke-width="2.8"/>
+    <path d="M-24 -4Q-20 -24 -2 -18Q23 -18 24 -2Q21 8 1 13Q-24 18 -24 -4" fill="#f9c574"/>
+    <path d="M-15 -6L-13 -8M-2 -14h1M11 -9l2 2M-3 2l-3 3M10 10h1" fill="none" stroke="#bf7138" stroke-width="2.7"/>
+    <path d="M-19 -9Q-16 -15 -8 -15" fill="none" stroke="#ffe8a9" stroke-width="3.4"/>
+</g>
+<g id="meal-mound">
+    <path d="M10 48Q4 39 16 31Q15 19 30 20Q37 9 51 15Q61 9 72 19Q83 18 84 33Q96 37 91 48Q101 59 90 66Q94 78 80 80Q75 92 61 86Q52 99 40 87Q28 94 20 81Q7 78 11 67Q1 57 10 48Z" fill="currentColor" stroke="#112b54" stroke-width="2.3"/>
+</g>
+<g id="meal-greens">
+    <path d="M21 76Q3 76 11 59Q-2 46 14 38Q6 24 25 24Q25 10 42 16Q56 0 65 20Q83 10 79 29Q100 25 89 44Q103 56 84 63Q91 80 73 79Q70 95 53 83Q38 100 31 83Q16 89 21 76Z" fill="#62b55e" stroke="#112b54" stroke-width="2.2"/>
+</g>
+<g id="meal-cube">
+    <path d="M-13 -7L-2 -14L12 -8L13 7L3 13L-12 8Z" fill="#ffd47b" stroke="#112b54" stroke-width="1.8"/>
+    <path d="M-13 -7L-2 -14L12 -8L3 -1Z" fill="#fff2b8" stroke="#112b54" stroke-width="1.6"/>
+    <path d="M3 -1L12 -8L13 7L3 13Z" fill="#ffbc5b" stroke="#112b54" stroke-width="1.6"/>
+    <path d="M-9 -2L-8 4" fill="none" stroke="#fffef7" stroke-width="2.1"/>
+</g>
+<g id="meal-wedge">
+    <path d="M-35 2Q-38 10 -29 15Q-2 39 28 16Q36 11 34 3L0 -28Z" fill="#ee9740" stroke="#112b54" stroke-width="2.15"/>
+    <path d="M-35 2Q-1 38 34 3L0 -28Z" fill="#ffd47b" stroke="#112b54" stroke-width="2.1"/>
+    <path d="M-19 3l4 5M-5 -6l4 -2M15 6l4 -6M0 13l4 -2" fill="none" stroke="#c47728" stroke-width="3.5"/>
+</g>
+<g id="meal-grilled">
+    <path d="M-34 -31H36L34 31Q34 39 27 39H-29Q-33 39 -33 32Z" fill="#d77931" stroke="#112b54" stroke-width="2.7"/>
+    <path d="M-34 -27Q-34 -31 -30 -31H32Q37 -31 36 -26L31 25Q30 30 25 30L-29 31Q-33 31 -33 27Z" fill="#ffbd52" stroke="#112b54" stroke-width="2.4"/>
+    <path d="M-25 -20Q-23 -24 -18 -23L23 -24Q28 -24 26 -17L22 18Q22 23 16 22L-19 23Q-25 24 -25 17Z" fill="#f5a136"/>
+    <path d="M-20 -14L13 -16M-19 -2L18 -4M-18 11L15 9" fill="none" stroke="#bf6128" stroke-width="4.3"/>
+    <path d="M-28 -24H-13M-7 -24H-4" fill="none" stroke="#ffe998" stroke-width="2.8"/>
+    <path d="M-15 -9l2 -1m25 15h1m-27 10l2 1m4 2h1m21 -38h1" fill="none" stroke="#ffdc72" stroke-width="2.5"/>
+</g>
+</defs>
+<symbol viewBox="0 0 100 100" id="bread">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.91) translate(-50 -50)"><use xlink:href="#meal-loaf" transform="translate(57 45) rotate(11)"/>
+    <use xlink:href="#meal-loaf" transform="translate(42 55) rotate(-13)"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="egg">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(39 47) rotate(19)">
+      <path d="M-29 9C-29 -11 -15 -39 1 -39C16 -39 29 -11 29 8C29 49 -29 49 -29 9Z" fill="#f6b069" stroke="#112b54" stroke-width="2.9"/>
+      <path d="M-26 14Q7 44 24 -11Q36 32 5 37Q-20 38 -26 14" fill="#e17a33"/>
+      <path d="M-17 -7Q-14 -21 -5 -25" fill="none" stroke="#ffe6ae" stroke-width="5.3"/>
+      <path d="M3 -7L4 -6M8 -26V-25M13 -17L15 -16M-20 2V3M-9 6H-8M-11 17L-9 18M-2 11H0M4 -15H5" fill="none" stroke="#c26129" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(63 62) rotate(-14)">
+      <path d="M-29 -4Q-28 -13 -15 -14L-8 -20L2 -14L12 -19L19 -13Q29 -13 30 -4Q32 25 3 30Q-27 31 -29 -4Z" fill="#fffdf0" stroke="#112b54" stroke-width="2.7"/>
+      <ellipse cx="2" cy="-3" rx="16" ry="15" fill="#ffaa18" stroke="#112b54" stroke-width="2.2"/>
+      <path d="M-12 -3A14 13 0 0 1 15 -6Q14 6 2 8Q-13 8 -12 -3Z" fill="#ffda3c"/>
+      <path d="M-6 -6Q-4 -11 1 -10" stroke="#fffef7" stroke-width="3.6" fill="none"/>
+      <path d="M-29 -4L-22 2L-14 -1L-5 8L2 3L10 8L17 1L23 3L30 -4Q32 25 3 30Q-27 31 -29 -4Z" fill="#ffa657" stroke="#112b54" stroke-width="2.6"/>
+      <path d="M-21 16Q7 31 28 2Q25 27 4 28Q-13 28 -21 16Z" fill="#e17832"/>
+      <path d="M-19 9L-15 14M-10 18H-9" stroke="#ffdf9b" stroke-width="3.4"/>
+      <path d="M-4 15H-3M6 20L7 21M16 11H17" stroke="#bf5b29" stroke-width="2.4"/>
+    </g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="milk">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(7 50 50)">
+      <path d="M35 10H65V28C65 37 79 40 79 54V84Q79 94 50 94Q21 94 21 84V54C21 40 35 37 35 28Z" fill="#fffef7" stroke="#112b54" stroke-width="3"/>
+      <path d="M54 18V28Q54 34 61 41Q66 46 66 57V80Q66 90 38 92Q76 94 77 84V54C77 41 63 37 63 28V18Z" fill="#c1dcff"/>
+      <path d="M35 19L65 18V26Q50 24 35 26Z" fill="#82b4ea"/>
+      <path d="M31 10C31 4 69 4 69 10V20Q50 23 31 20Z" fill="#2149ce" stroke="#112b54" stroke-width="2.7"/>
+      <path d="M37 11V16M43 11V16M49 11V16M55 11V16M61 11V16" stroke="#fffef7" stroke-width="1.9"/>
+      <path d="M29 41Q50 46 71 41M28 85Q49 90 71 85" fill="none" stroke="#112b54" stroke-width="2"/>
+      <path d="M21 47Q50 53 79 47V79Q50 86 21 79Z" fill="#244dd9" stroke="#112b54" stroke-width="2.6"/>
+      <path d="M67 51L77 49V77L66 79Z" fill="#153fae"/>
+      <path d="M49 53Q50 51 52 54C54 58 61 64 61 69C61 83 39 83 39 69Q39 64 49 53Z" fill="#fffef7"/>
+      <path d="M45 70Q45 73 49 74" fill="none" stroke="#a3c6ff" stroke-width="2.8"/>
+      <path d="M29 55V69M29 74V75" stroke="#8bc8ff" stroke-width="3.4"/>
+      <path d="M69 56V62M66 59H72" stroke="#fff5a4" stroke-width="2.3"/>
+    </g>
+    <path d="M15 34Q2 28 8 22Q14 17 15 34ZM19 27Q16 14 22 16Q26 17 19 27Z" fill="#fffef7" stroke="#112b54" stroke-width="1.9"/>
+    <circle cx="88" cy="37" r="3" fill="#fffef7" stroke="#112b54" stroke-width="1.8"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="potato">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.945) translate(-50 -50)"><use xlink:href="#meal-tuber" transform="translate(44 35) rotate(-21) scale(1.2)"/>
+    <use xlink:href="#meal-tuber" transform="translate(67 63) rotate(62) scale(1.05)"/>
+    <use xlink:href="#meal-tuber" transform="translate(31 67) rotate(13) scale(0.9)"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="lemonRice">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g color="#fff4bf"><use xlink:href="#meal-mound" transform="translate(0 0)"/></g><path d="M14 66Q76 95 86 34Q94 39 89 48Q98 58 88 65Q92 76 79 78Q74 89 60 84Q52 96 40 85Q28 92 21 79Q10 76 14 66" fill="#ffda69"/><path d="M17 44l4 -1M24 35l-2 -4M32 27l4 2M42 19l4 2M56 21l3 -2M67 29l-3 2M74 24l3 2M80 39l4 2M31 39l4 -3M42 31v4M45 27l4 -1M54 30l2 3M66 38l4 -2M83 49l4 -1M14 56l4 -3M26 51l4 2M38 43l4 2M47 47l4 -3M58 44l3 1M71 48l-2 3M81 54l4 2M15 69l-1 -4M25 63l4 -2M36 61l-3 -2M47 57l5 -2M57 60l-1 -3M69 62l4 -2M79 65l4 1M23 75l3 -3M39 71l3 -3M52 69l3 3M64 73l-4 1M75 71l-2 3M32 81l4 -1M47 81l4 2M58 79l3 -2M70 82l2 -2" fill="none" stroke="#d29735" stroke-width="2.35"/>
+    <use xlink:href="#meal-sun" transform="translate(72 26) rotate(-14) scale(1.11)"/>
+    <use xlink:href="#meal-leaves" transform="translate(50 51) rotate(16) scale(0.91)"/>
+    <use xlink:href="#meal-sprig" transform="translate(28 53) rotate(32) scale(0.71)"/><use xlink:href="#meal-sprig" transform="translate(64 71) rotate(-23) scale(0.75)"/><use xlink:href="#meal-sprig" transform="translate(34 24) rotate(65) scale(0.5)"/><use xlink:href="#meal-sprig" transform="translate(42 74) rotate(41) scale(0.5)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="tomatoRice">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g color="#ff9863"><use xlink:href="#meal-mound" transform="translate(0 0)"/></g><path d="M14 66Q76 95 86 34Q94 39 89 48Q98 58 88 65Q92 76 79 78Q74 89 60 84Q52 96 40 85Q28 92 21 79Q10 76 14 66" fill="#df5135"/><path d="M17 44l4 -1M24 35l-2 -4M32 27l4 2M42 19l4 2M56 21l3 -2M67 29l-3 2M74 24l3 2M80 39l4 2M31 39l4 -3M42 31v4M45 27l4 -1M54 30l2 3M66 38l4 -2M83 49l4 -1M14 56l4 -3M26 51l4 2M38 43l4 2M47 47l4 -3M58 44l3 1M71 48l-2 3M81 54l4 2M15 69l-1 -4M25 63l4 -2M36 61l-3 -2M47 57l5 -2M57 60l-1 -3M69 62l4 -2M79 65l4 1M23 75l3 -3M39 71l3 -3M52 69l3 3M64 73l-4 1M75 71l-2 3M32 81l4 -1M47 81l4 2M58 79l3 -2M70 82l2 -2" fill="none" stroke="#af3d27" stroke-width="2.35"/>
+    <path d="M27 38l3 -2M48 20l3 1M39 71l3 1M32 52l3 2M65 58l-1 -4M54 79l-4 -1M21 62l2 2M43 33l4 2" fill="none" stroke="#ffdbab" stroke-width="2.5"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(56 31) rotate(30) scale(1.22)"/><use xlink:href="#meal-sliceTom" transform="translate(76 46) rotate(-20) scale(1.1)"/><use xlink:href="#meal-sliceTom" transform="translate(35 68) rotate(10) scale(0.83)"/>
+    <use xlink:href="#meal-leaves" transform="translate(49 60) rotate(-38) scale(0.92)"/>
+    <use xlink:href="#meal-sprig" transform="translate(22 32) rotate(34) scale(0.55)"/><use xlink:href="#meal-sprig" transform="translate(63 76) rotate(-20) scale(0.65)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="sunnyPeas">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.96) translate(-50 -50)"><use xlink:href="#meal-pea" transform="translate(36 23) rotate(-40)"/><use xlink:href="#meal-pea" transform="translate(58 22) rotate(50)"/><use xlink:href="#meal-pea" transform="translate(20 38) rotate(-24)"/><use xlink:href="#meal-pea" transform="translate(41 41) rotate(-12)"/><use xlink:href="#meal-pea" transform="translate(61 43) rotate(64)"/><use xlink:href="#meal-pea" transform="translate(78 38) rotate(15)"/><use xlink:href="#meal-pea" transform="translate(18 58) rotate(65)"/><use xlink:href="#meal-pea" transform="translate(36 63) rotate(125)"/><use xlink:href="#meal-pea" transform="translate(58 66) rotate(47)"/><use xlink:href="#meal-pea" transform="translate(79 58) rotate(-21)"/><use xlink:href="#meal-pea" transform="translate(32 77) rotate(55)"/><use xlink:href="#meal-pea" transform="translate(52 84) rotate(15)"/><use xlink:href="#meal-pea" transform="translate(69 76) rotate(41)"/><use xlink:href="#meal-pea" transform="translate(47 61) rotate(-34) scale(1.12)"/><use xlink:href="#meal-pea" transform="translate(26 51) rotate(-21) scale(1.18)"/><use xlink:href="#meal-pea" transform="translate(52 36) rotate(14) scale(1.15)"/><use xlink:href="#meal-pea" transform="translate(69 54) rotate(43) scale(1.08)"/>
+    <use xlink:href="#meal-sun" transform="translate(74 26) rotate(-19) scale(1.04)"/>
+    <use xlink:href="#meal-leaves" transform="translate(35 49) rotate(-27) scale(0.82)"/>
+    <use xlink:href="#meal-sprig" transform="translate(22 72) rotate(52) scale(0.71)"/><use xlink:href="#meal-sprig" transform="translate(57 64) rotate(-35) scale(0.71)"/><use xlink:href="#meal-sprig" transform="translate(77 69) rotate(-41) scale(0.63)"/><use xlink:href="#meal-sprig" transform="translate(43 20) rotate(-30) scale(0.69)"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="quickSalad">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#meal-greens" transform="translate(0 0)"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(25 38) rotate(53) scale(1.05)"/><use xlink:href="#meal-sliceCuke" transform="translate(49 24) rotate(-54)"/><use xlink:href="#meal-sliceCuke" transform="translate(76 41) rotate(16)"/><use xlink:href="#meal-sliceCuke" transform="translate(71 69) rotate(77)"/><use xlink:href="#meal-sliceCuke" transform="translate(28 68) rotate(-30)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(38 27) rotate(-32)"/><use xlink:href="#meal-sliceTom" transform="translate(70 30) rotate(-1) scale(1.1)"/><use xlink:href="#meal-sliceTom" transform="translate(76 56) rotate(37)"/><use xlink:href="#meal-sliceTom" transform="translate(47 76) rotate(42)"/><use xlink:href="#meal-sliceTom" transform="translate(24 58) rotate(12)"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(47 54) rotate(32) scale(1.25)"/><use xlink:href="#meal-sliceCuke" transform="translate(61 64) rotate(16)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(52 42) rotate(67) scale(1.06)"/>
+    <use xlink:href="#meal-leaves" transform="translate(40 61) rotate(-21) scale(0.81)"/>
+  </g>
+</symbol>
+<symbol id="nutSalad" viewBox="0 0 100 100">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M11 60Q7 24 35 28Q55 12 70 29Q96 35 90 64Q54 98 11 60Z" fill="#4ca54d" stroke="#112b54" stroke-width="2.55"/>
+    <use xlink:href="#meal-saladTom" transform="translate(30 29) rotate(16) scale(1.1)"/>
+    <use xlink:href="#meal-pea" transform="translate(49 24) rotate(-7) scale(1.16)"/>
+    <use xlink:href="#meal-saladCuke" transform="translate(66 29) rotate(-17)"/>
+    <use xlink:href="#meal-pea" transform="translate(22 45) rotate(36) scale(1.14)"/>
+    <use xlink:href="#meal-saladCuke" transform="translate(40 42) rotate(22)"/>
+    <use xlink:href="#meal-pea" transform="translate(57 40) rotate(10) scale(1.2)"/>
+    <use xlink:href="#meal-saladTom" transform="translate(78 44) rotate(20)"/>
+    <use xlink:href="#meal-saladCuke" transform="translate(28 57) rotate(-8)"/>
+    <use xlink:href="#meal-pea" transform="translate(46 58) rotate(-22)"/>
+    <use xlink:href="#meal-saladTom" transform="translate(63 56) rotate(-9)"/>
+    <use xlink:href="#meal-leaves" transform="translate(43 36) rotate(-12) scale(0.73)"/>
+    <path d="M5 48Q48 79 95 48Q88 79 61 86L60 90H40L38 86Q12 80 5 48Z" fill="#ef743b" stroke="#112b54" stroke-width="2.55"/>
+    <path d="M24 77Q66 82 87 54L93 51Q84 78 59 85L41 85Z" fill="#d04b2a"/>
+    <path d="M8 54Q50 85 92 54M38 83Q51 86 62 83" fill="none" stroke="#fffef7" stroke-width="2.6"/>
+    <path d="M27 69l5 4M73 69l-5 4M47 76h6" fill="none" stroke="#ffcf68" stroke-width="3.8"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="homeSalad">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#meal-greens" transform="translate(0 0)"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(25 36) rotate(14)"/><use xlink:href="#meal-sliceCuke" transform="translate(60 28) rotate(43)"/><use xlink:href="#meal-sliceCuke" transform="translate(71 72) rotate(-22)"/><use xlink:href="#meal-sliceCuke" transform="translate(27 69) rotate(-5)"/>
+    <use xlink:href="#meal-cube" transform="translate(39 23) rotate(11)"/><use xlink:href="#meal-cube" transform="translate(52 77) rotate(-23)"/><use xlink:href="#meal-cube" transform="translate(68 51) rotate(64)"/><use xlink:href="#meal-cube" transform="translate(80 39) rotate(-12)"/><use xlink:href="#meal-cube" transform="translate(34 52) rotate(-17)"/><use xlink:href="#meal-cube" transform="translate(46 39) rotate(31)"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(63 41) rotate(-23)"/><use xlink:href="#meal-sliceCuke" transform="translate(40 62) rotate(42)"/>
+    <use xlink:href="#meal-cube" transform="translate(63 66) rotate(20)"/><use xlink:href="#meal-cube" transform="translate(47 48) rotate(-14)"/>
+    <use xlink:href="#meal-sprig" transform="translate(28 49) rotate(26) scale(0.8)"/><use xlink:href="#meal-sprig" transform="translate(47 23) rotate(6) scale(0.66)"/><use xlink:href="#meal-sprig" transform="translate(59 68) rotate(-22) scale(0.72)"/><use xlink:href="#meal-sprig" transform="translate(22 73) rotate(21) scale(0.73)"/><use xlink:href="#meal-sprig" transform="translate(77 42) rotate(33) scale(0.74)"/><use xlink:href="#meal-sprig" transform="translate(52 50) rotate(30) scale(0.58)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="tzatziki">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 42Q6 79 37 86V90H63V86Q94 79 95 42Z" fill="#2149ce" stroke="#112b54" stroke-width="2.7"/><path d="M14 62Q50 85 86 62" fill="none" stroke="#fffef7" stroke-width="2.5"/><path d="M33 77L37 79M49 80H51M63 79L67 77" fill="none" stroke="#fffef7" stroke-width="2.4"/><ellipse cx="50" cy="41" rx="45" ry="27" fill="#fffef7" stroke="#112b54" stroke-width="2.6"/><ellipse cx="50" cy="41" rx="40" ry="22" fill="#fffef7" stroke="#87a8dc" stroke-width="1.8"/>
+    <path d="M19 42C22 25 77 22 81 40C85 57 30 61 34 44C36 38 49 37 56 40" fill="none" stroke="#c7deff" stroke-width="3.4"/>
+    <path d="M25 46l4 3m10 -11 4 3m9 8 4 1m12 -12 3 3M42 25l3 1M60 34l3 -2M79 47l-4 2" fill="none" stroke="#45ad62" stroke-width="3.7"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(26 25) rotate(-32) scale(0.94)"/><use xlink:href="#meal-sliceCuke" transform="translate(44 29) rotate(13) scale(0.87)"/>
+    <use xlink:href="#meal-herb" transform="translate(52 37) rotate(8) scale(1.06)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="hummus">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 42Q6 79 37 86V90H63V86Q94 79 95 42Z" fill="#ee6740" stroke="#112b54" stroke-width="2.7"/><path d="M14 62Q50 85 86 62" fill="none" stroke="#fffef7" stroke-width="2.5"/><path d="M33 77L37 79M49 80H51M63 79L67 77" fill="none" stroke="#fffef7" stroke-width="2.4"/><ellipse cx="50" cy="41" rx="45" ry="27" fill="#fffef7" stroke="#112b54" stroke-width="2.6"/><ellipse cx="50" cy="41" rx="40" ry="22" fill="#ffe598" stroke="#c67933" stroke-width="1.8"/>
+    <path d="M19 42C22 25 77 22 81 40C85 57 30 61 34 44C36 38 49 37 56 40" fill="none" stroke="#e79e35" stroke-width="4.4"/>
+    <path d="M22 42Q30 28 57 31M44 46Q49 42 58 45" fill="none" stroke="#fff6d6" stroke-width="3.4"/>
+    <use xlink:href="#meal-pea" transform="translate(58 43) rotate(61) scale(0.7)"/><use xlink:href="#meal-pea" transform="translate(45 42) rotate(-12) scale(0.72)"/><use xlink:href="#meal-pea" transform="translate(51 32) rotate(15) scale(0.69)"/>
+    <path d="M69 51l2 -1m-37 -11 2 -1m-4 13 3 2M56 54l3 -1" fill="none" stroke="#d83b26" stroke-width="2.6"/>
+    <use xlink:href="#meal-leaves" transform="translate(65 34) rotate(14) scale(0.91)"/>
+    <use xlink:href="#meal-sprig" transform="translate(25 31) rotate(32) scale(0.78)"/><use xlink:href="#meal-sprig" transform="translate(39 50) rotate(-22) scale(0.52)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="tarator">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="50" cy="51" r="44" fill="#2149ce" stroke="#112b54" stroke-width="2.5"/><circle cx="50" cy="49" r="43" fill="#fffef7" stroke="#112b54" stroke-width="2.4"/><circle cx="50" cy="49" r="37" fill="#e9f9e6" stroke="#2149ce" stroke-width="2"/><path d="M14 48Q20 17 50 15Q79 15 86 48Q83 17 50 13Q17 14 14 48" fill="#b1decb"/>
+    <path d="M25 53Q20 40 32 34M52 72Q69 72 75 56M40 26Q52 21 62 27" fill="none" stroke="#b4e6d1" stroke-width="3.5"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(36 36) rotate(-36) scale(0.92)"/><use xlink:href="#meal-sliceCuke" transform="translate(30 53) rotate(58) scale(0.91)"/><use xlink:href="#meal-sliceCuke" transform="translate(56 65) rotate(-16) scale(0.87)"/>
+    <use xlink:href="#meal-leaves" transform="translate(52 51) rotate(23) scale(0.95)"/>
+    <path d="M32 68l4 3M50 22l3 2M42 60l2 3M35 21l3 -1M52 54l3 1M74 41l3 -2M73 62l2 -3M38 77l2 1M62 50l3 -1M23 38l-1 3" fill="none" stroke="#338451" stroke-width="3.1"/>
+    <use xlink:href="#meal-sprig" transform="translate(68 29) rotate(15) scale(0.61)"/><use xlink:href="#meal-sprig" transform="translate(51 79) rotate(-26) scale(0.6)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="coldSoup">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="50" cy="51" r="44" fill="#c6412e" stroke="#112b54" stroke-width="2.5"/><circle cx="50" cy="49" r="43" fill="#fffef7" stroke="#112b54" stroke-width="2.4"/><circle cx="50" cy="49" r="37" fill="#ff5c40" stroke="#c6412e" stroke-width="2"/><path d="M14 48Q20 17 50 15Q79 15 86 48Q83 17 50 13Q17 14 14 48" fill="#d83b26"/>
+    <path d="M27 57C16 26 62 17 72 43C80 66 47 75 40 56C33 40 54 37 56 48" fill="none" stroke="#ffeac8" stroke-width="4.2"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(31 26) rotate(-21) scale(0.95)"/>
+    <use xlink:href="#meal-sliceCuke" transform="translate(72 65) rotate(22) scale(0.91)"/>
+    <use xlink:href="#meal-leaves" transform="translate(54 46) rotate(9) scale(0.84)"/>
+    <use xlink:href="#meal-sprig" transform="translate(31 63) rotate(35) scale(0.6)"/><use xlink:href="#meal-sprig" transform="translate(59 72) rotate(-28) scale(0.59)"/><use xlink:href="#meal-sprig" transform="translate(23 46) rotate(-17) scale(0.56)"/>
+    <path d="M44 76l2 1M63 26l-1 -2M34 47l1 1M79 40l-1 -2M62 62l2 -1" fill="none" stroke="#d83b26" stroke-width="3.6"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="porridge">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M5 42Q6 79 37 86V90H63V86Q94 79 95 42Z" fill="#45a6b0" stroke="#112b54" stroke-width="2.7"/><path d="M14 62Q50 85 86 62" fill="none" stroke="#fffef7" stroke-width="2.5"/><path d="M33 77L37 79M49 80H51M63 79L67 77" fill="none" stroke="#fffef7" stroke-width="2.4"/><ellipse cx="50" cy="41" rx="45" ry="27" fill="#fffef7" stroke="#112b54" stroke-width="2.6"/><ellipse cx="50" cy="41" rx="40" ry="22" fill="#fff3d1" stroke="#bd9b6e" stroke-width="1.8"/>
+    <path d="M19 39l4 -2M28 32l4 1M43 25l4 -1M62 29l4 2M77 34l3 3M24 46l4 2M37 40l2 -2M51 50l4 2M68 43l4 -2M64 53l4 -1M38 52l-2 -2M76 48l3 -2" fill="none" stroke="#dab57c" stroke-width="2.5"/>
+    <ellipse cx="49" cy="39" rx="18" ry="9" fill="#ffda59"/>
+    <use xlink:href="#meal-butter" transform="translate(49 32) rotate(9) scale(1.2)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="pitaPocket">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(23 50 50)"><path d="M12 41C14 13 87 15 87 42L70 86Q52 97 30 86Z" fill="#dd8133" stroke="#112b54" stroke-width="2.5"/><path d="M19 48Q4 40 16 33Q10 16 27 18Q31 6 42 14Q49 4 60 16Q75 11 76 24Q93 24 82 43Z" fill="#45ad62" stroke="#112b54" stroke-width="2.4"/><use xlink:href="#meal-pea" transform="translate(27 31) rotate(40) scale(0.9)"/><use xlink:href="#meal-pea" transform="translate(47 24) rotate(-56) scale(0.92)"/><use xlink:href="#meal-pea" transform="translate(63 27) rotate(42)"/><use xlink:href="#meal-pea" transform="translate(43 43) rotate(32)"/><use xlink:href="#meal-pea" transform="translate(69 46) rotate(24) scale(0.92)"/><path d="M24 39Q21 30 34 33Q37 26 45 32Q52 24 57 34Q68 30 75 40L67 57L26 53Z" fill="#fffef7" stroke="#112b54" stroke-width="1.9"/><use xlink:href="#meal-pea" transform="translate(32 43) rotate(36) scale(0.8)"/><use xlink:href="#meal-pea" transform="translate(56 43) rotate(44) scale(0.86)"/><path d="M12 40Q34 35 56 50L73 86Q52 97 31 87Z" fill="#ee9740" stroke="#112b54" stroke-width="2.5"/><path d="M87 39Q44 33 31 87Q49 97 70 87Z" fill="#ffd47b" stroke="#112b54" stroke-width="2.6"/><path d="M32 51l3 6M64 50l-6 4M70 62l-4 3M51 67l-1 5M58 81l4 -3" fill="none" stroke="#c16c30" stroke-width="3"/><use xlink:href="#meal-sprig" transform="translate(39 30) rotate(21) scale(0.73)"/><use xlink:href="#meal-sprig" transform="translate(59 40) rotate(45) scale(0.53)"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="crispyPita">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.96) translate(-50 -50)"><use xlink:href="#meal-wedge" transform="translate(45 31) rotate(154) scale(1.01)"/>
+    <use xlink:href="#meal-wedge" transform="translate(61 62) rotate(-33) scale(1.12)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(28 46) rotate(-17) scale(1.1)"/><use xlink:href="#meal-sliceTom" transform="translate(68 39) rotate(43) scale(0.99)"/>
+    <use xlink:href="#meal-pea" transform="translate(40 56) rotate(-13) scale(0.96)"/><use xlink:href="#meal-pea" transform="translate(50 42) rotate(31) scale(0.97)"/><use xlink:href="#meal-pea" transform="translate(64 60) rotate(15) scale(0.84)"/>
+    <use xlink:href="#meal-wedge" transform="translate(37 71) rotate(23) scale(0.97)"/>
+    <use xlink:href="#meal-leaves" transform="translate(50 59) rotate(-17) scale(0.76)"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="lemonade">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.94) translate(-50 -50)"><path d="M20 25H81L72 92Q51 97 29 92Z" fill="#dff5ff" stroke="#112b54" stroke-width="2.9"/>
+    <path d="M24 38H77L70 88Q50 92 31 88Z" fill="#ffda3c"/>
+    <ellipse cx="50.5" cy="38" rx="26.5" ry="4.5" fill="#fff28c"/>
+    <path d="M51 72L66 10L85 6" fill="none" stroke="#112b54" stroke-width="7"/>
+    <path d="M51 72L66 10L85 6" fill="none" stroke="#ff5c40" stroke-width="3.8"/>
+    <path d="M27 31L31 61" fill="none" stroke="#fffef7" stroke-width="3"/>
+    <path d="M35 48L47 44L52 56L39 61ZM48 68L61 63L66 77L53 81Z" fill="#fffef7" stroke="#eca429" stroke-width="1.4"/>
+    <path d="M41 52L44 51M55 72L59 70" fill="none" stroke="#c9dfff" stroke-width="2.5"/>
+    <use xlink:href="#meal-sun" transform="translate(25 27) rotate(-15) scale(1.05)"/>
+    <use xlink:href="#meal-leaves" transform="translate(48 39) rotate(14) scale(0.86)"/>
+    <circle cx="63" cy="52" r="2.5" fill="#fffef7"/>
+    <circle cx="40" cy="71" r="3.2" fill="#fffef7"/>
+    <circle cx="46" cy="82" r="1.8" fill="#fffef7"/>
+    <circle cx="67" cy="61" r="1.9" fill="#fffef7"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="lassi">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M17 23Q21 64 44 72V84Q32 85 29 89Q27 95 50 95Q73 95 71 89Q68 85 56 84V72Q79 64 83 23Z" fill="#d7efff" stroke="#112b54" stroke-width="2.8"/>
+    <path d="M20 28Q27 68 50 69Q73 68 80 28Z" fill="#fff0af"/>
+    <path d="M35 61Q65 68 71 33L79 32Q67 85 35 61" fill="#ffda3c"/>
+    <ellipse cx="50" cy="24" rx="33" ry="11" fill="#fffef7" stroke="#112b54" stroke-width="2.25"/>
+    <path d="M27 28Q45 17 65 24M35 38l4 3M52 29l4 -2M49 56l2 1" fill="none" stroke="#a5c455" stroke-width="2.8"/>
+    <path d="M30 42L34 50" fill="none" stroke="#fffef7" stroke-width="3.5"/>
+    <use xlink:href="#meal-sun" transform="translate(72 26) rotate(8) scale(0.94)"/>
+    <use xlink:href="#meal-leaves" transform="translate(48 31) rotate(-18) scale(0.9)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="shake">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(50 50) scale(0.93) translate(-50 -50)"><path d="M59 40C101 19 111 78 63 77L61 66C91 68 91 37 61 51Z" fill="#d2ecff" stroke="#112b54" stroke-width="2.4"/>
+    <path d="M13 28H74L71 86Q71 94 43 94Q15 94 15 86Z" fill="#e6f6ff" stroke="#112b54" stroke-width="2.9"/>
+    <path d="M17 31H70V81Q70 89 43 89Q17 89 17 81Z" fill="#b5e895"/>
+    <path d="M60 32H71L69 82Q67 89 41 89Q60 85 60 79Z" fill="#75cd87"/>
+    <path d="M43 38L30 11L12 7" fill="none" stroke="#112b54" stroke-width="7"/>
+    <path d="M43 38L30 11L12 7" fill="none" stroke="#2149ce" stroke-width="4"/>
+    <path d="M13 32Q6 18 24 20Q28 12 42 20Q53 16 59 22Q76 19 75 32Q72 37 64 36Q56 42 39 38Q26 34 23 43Q15 48 13 32Z" fill="#fffef7" stroke="#112b54" stroke-width="2.15"/>
+    <use xlink:href="#meal-leaves" transform="translate(50 33) rotate(12) scale(1.07)"/>
+    <path d="M25 51V73M25 79V80" fill="none" stroke="#fffef7" stroke-width="4"/>
+    <path d="M39 49l3 2M54 56l4 -2M43 68l-3 2M53 76l1 2M61 43l2 -1" fill="none" stroke="#45ad62" stroke-width="3"/></g>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="omelet">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-24 49 53)">
+      <path d="M6 51Q5 33 26 29Q54 14 85 32Q92 36 95 52Q95 73 79 76Q72 82 60 79Q51 84 36 80Q22 83 14 74Q5 67 6 51Z" fill="#e78830" stroke="#112b54" stroke-width="2.5"/>
+      <path d="M10 51Q44 62 85 49L93 52Q95 68 75 74Q66 79 52 75Q43 81 24 75Q14 75 9 63Z" fill="#ffdf63"/>
+      <path d="M13 57Q13 49 25 49Q34 41 47 45Q60 40 88 52Q93 65 74 67Q65 73 55 69Q45 75 35 70Q21 71 13 61Z" stroke="#b55b24" stroke-width="1.75" fill="#fff6b3"/>
+      <path d="M27 64L30 62M41 66H44M57 65L61 63M70 63L74 61M18 62V63" stroke="#ecaa26" stroke-width="2.5"/>
+      <use xlink:href="#meal-sprig" transform="translate(50 67) rotate(21) scale(.54)"/>
+      <use xlink:href="#meal-sprig" transform="translate(83 61) rotate(-42) scale(.66)"/>
+      <path d="M5 51Q5 23 31 21Q41 12 57 19Q75 15 85 29Q96 39 95 52Q94 62 81 59Q76 64 65 60Q57 66 44 61Q35 67 26 61Q9 65 5 51Z" fill="#ffcf2e" stroke="#112b54" stroke-width="2.6"/>
+      <path d="M8 51Q7 26 33 23Q43 15 57 21Q71 17 82 29Q89 44 75 41Q70 53 53 49Q39 58 26 50Q15 56 8 51Z" fill="#ffe15c"/>
+      <path d="M15 41Q19 30 31 30M37 27L41 25" stroke="#fff8c3" stroke-width="4.5" fill="none"/>
+      <path d="M18 50L22 48M34 41L37 44M57 29L61 27M64 47L68 45M78 36L81 38M49 52L54 50M87 48L88 50" stroke="#ee8f25" stroke-width="3.3"/>
+      <use xlink:href="#meal-sprig" transform="translate(45 39) rotate(56) scale(0.72)"/>
+      <use xlink:href="#meal-sprig" transform="translate(28 53) rotate(-12) scale(0.53)"/>
+      <use xlink:href="#meal-sprig" transform="translate(74 54) rotate(-24) scale(0.62)"/>
+      <use xlink:href="#meal-sprig" transform="translate(59 39) rotate(-4) scale(0.55)"/>
+    </g>
+    <use xlink:href="#meal-sprig" transform="translate(74 79) rotate(36) scale(0.63)"/>
+    <use xlink:href="#meal-sprig" transform="translate(18 30) rotate(-25) scale(0.6)"/>
+  </g>
+</symbol>
+<symbol viewBox="0 0 100 100" id="tomatoToast">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#meal-loaf" transform="translate(50 52) rotate(15) scale(1.13)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(43 29) rotate(12) scale(1.12)"/><use xlink:href="#meal-sliceTom" transform="translate(69 39) rotate(-30) scale(1.11)"/><use xlink:href="#meal-sliceTom" transform="translate(33 58) rotate(61) scale(1.1)"/><use xlink:href="#meal-sliceTom" transform="translate(57 66) rotate(15) scale(1.13)"/>
+    <use xlink:href="#meal-leaves" transform="translate(47 53) rotate(18) scale(1.11)"/>
+    <use xlink:href="#meal-sprig" transform="translate(67 46) rotate(39) scale(0.59)"/><use xlink:href="#meal-sprig" transform="translate(35 66) rotate(15) scale(0.63)"/><use xlink:href="#meal-sprig" transform="translate(55 77) rotate(45) scale(0.54)"/>
+  </g>
+</symbol>
+<symbol id="friedEgg" viewBox="0 0 100 100">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#meal-sliceTom" transform="translate(26 34) rotate(-42) scale(1.21)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(52 26) rotate(21) scale(1.21)"/>
+    <use xlink:href="#meal-sliceTom" transform="translate(74 37) rotate(33) scale(1.24)"/>
+    <path d="M7 60Q11 48 22 44Q29 27 46 33Q54 37 65 37C85 35 102 51 92 67Q88 83 71 82Q53 97 35 85C19 88 2 77 7 60Z" fill="#f3b449" stroke="#112b54" stroke-width="2.55"/>
+    <path d="M8 60Q7 48 22 42Q31 25 44 31Q55 35 62 33C82 30 100 47 92 62Q91 79 71 78Q54 91 33 82C13 84 4 73 8 60Z" fill="#fffef7" stroke="#112b54" stroke-width="2.1"/>
+    <path d="M9 66Q20 77 35 75C63 82 85 64 92 53Q91 81 70 76Q53 89 34 80Q12 82 9 66Z" fill="#d7e8ff"/>
+    <use xlink:href="#meal-yolk" transform="translate(35 52) rotate(-8)"/>
+    <use xlink:href="#meal-yolk" transform="translate(67 55) rotate(11) scale(0.93)"/>
+    <use xlink:href="#meal-sprig" transform="translate(48 73) rotate(18) scale(0.75)"/>
+    <use xlink:href="#meal-sprig" transform="translate(83 45) rotate(56) scale(0.68)"/>
+    <use xlink:href="#meal-sprig" transform="translate(19 66) rotate(-36) scale(0.63)"/>
+    <path d="M25 73h2M51 42l2 -1M55 72l2 1M79 66h1M45 36h1" fill="none" stroke="#112b54" stroke-width="2"/>
+  </g>
+</symbol>
+<symbol id="frenchToast" viewBox="0 0 100 100">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#meal-grilled" transform="translate(58 42) rotate(13) scale(.89 .83)"/>
+    <use xlink:href="#meal-grilled" transform="translate(43 54) rotate(-16) scale(.93 .88)"/>
+    <g transform="rotate(-16 43 54)">
+    <path d="M20 47Q22 41 33 42Q41 35 52 40Q69 39 65 49Q71 54 63 57Q58 56 57 63C57 73 47 74 47 65Q47 56 39 56Q27 61 27 54Q14 54 20 47Z" fill="#db6e27"/>
+      <path d="M20 44Q23 40 33 39Q41 32 52 37Q69 36 65 46Q71 51 63 54Q55 53 55 61C55 69 49 69 49 61Q49 52 39 53Q27 58 27 51Q14 51 20 44Z" fill="#ffdf6b"/>
+      <path d="M53 57v4M23 46h2M60 45h1" fill="none" stroke="#fffef7" stroke-width="2.4"/>
+    </g>
+    <use xlink:href="#meal-butter" transform="translate(41 42) rotate(-2) scale(1.23)"/>
+    <path d="M83 83l2 -2M90 74l2 1M76 90h1" fill="none" stroke="#d17b29" stroke-width="3.6"/>
+  </g>
+</symbol>
+<symbol id="mash" viewBox="0 0 100 100">
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="50" cy="62" rx="44" ry="28" fill="#173d9a" stroke="#112b54" stroke-width="2.55"/>
+    <ellipse cx="50" cy="58" rx="45" ry="27" fill="#fffef7" stroke="#112b54" stroke-width="2.55"/>
+    <ellipse cx="50" cy="58" rx="39" ry="22" fill="#d3e6ff" stroke="#2149ce" stroke-width="2"/>
+    <path d="M14 55Q8 45 22 38Q22 27 37 26Q46 13 57 23Q75 18 77 35Q89 35 86 49Q95 61 74 68Q68 78 48 73Q27 76 24 66Q11 65 14 55Z" fill="#ffe59a" stroke="#112b54" stroke-width="2.55"/>
+    <path d="M17 53Q14 45 27 40Q27 30 39 30Q53 17 60 27Q73 23 72 36Q86 37 79 47Q76 61 58 60Q42 72 24 60Z" fill="#fff5c1"/>
+    <path d="M30 46Q48 35 71 40M28 52Q50 41 72 46M36 56Q52 48 68 52" fill="none" stroke="#f2b65a" stroke-width="2.8"/>
+    <path d="M20 45l4 -3M33 35l4 -2M53 23l2 1M19 53v1M39 64l7 1" fill="none" stroke="#fffef7" stroke-width="3.4"/>
+    <use xlink:href="#meal-butter" transform="translate(51 32) rotate(-10) scale(1.16)"/>
+    <use xlink:href="#meal-sprig" transform="translate(54 59) rotate(48) scale(0.75)"/>
+    <use xlink:href="#meal-sprig" transform="translate(23 54) rotate(-16) scale(0.68)"/>
+    <use xlink:href="#meal-sprig" transform="translate(70 38) rotate(23) scale(0.71)"/>
+    <path d="M68 61l3 -2M35 42l2 1M30 31l1 -1M38 57l2 1" fill="none" stroke="#52a34e" stroke-width="2.8"/>
+  </g>
+</symbol>
+</svg>

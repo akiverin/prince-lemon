@@ -1,0 +1,62 @@
+.root {
+  $self: &;
+
+  @include panel;
+  position: fixed;
+  width: min(calc(100% - 2rem), 33rem);
+  max-height: 88dvh;
+  padding: 0;
+  color: $color-ink;
+  overscroll-behavior: contain;
+  &[open] {
+    animation: reveal 0.3s cubic-bezier(0.23, 0.88, 0.28, 1.22);
+  }
+  &::backdrop {
+    background: rgb(14 37 68 / 48%);
+    backdrop-filter: blur(0.2rem);
+  }
+  &__surface {
+    display: grid;
+    gap: 1.05rem;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.35rem;
+  }
+  &__head {
+    @include row;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    justify-content: space-between;
+    padding-block: $spacing-sm;
+    margin-block: -$spacing-sm;
+    background: $color-paper;
+    box-shadow: 0 0.3rem 0.3rem $color-paper;
+    h2 {
+      font-size: clamp(1.15rem, 4.8vw, 1.42rem);
+    }
+    button {
+      @include pill;
+      flex-shrink: 0;
+      width: 2.3rem;
+      height: 2.3rem;
+      padding: 0;
+      transition: transform 0.23s ease;
+      &:hover {
+        transform: rotate(8deg);
+      }
+    }
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(0.85rem) scale(0.94);
+    }
+  }
+
+  @media (width <= 25rem) {
+    &__surface {
+      padding: 1rem;
+    }
+  }
+}

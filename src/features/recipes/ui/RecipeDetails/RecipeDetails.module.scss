@@ -1,0 +1,39 @@
+.root {
+  $self: &;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+  line-height: 1.42;
+  &__extras {
+    font-size: 0.92rem;
+    color: $color-muted;
+  }
+  &__portions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    li {
+      @include row(0.35rem);
+      padding: 0.24rem 0.72rem 0.24rem 0.36rem;
+      border-radius: $radius-full;
+      font-size: 0.9rem;
+      font-weight: 750;
+      background: $color-sky;
+    }
+    svg {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  > strong {
+    padding: 0.5rem;
+    border-radius: $radius-md;
+    text-align: center;
+    background: $color-cream;
+  }
+}

@@ -1,0 +1,53 @@
+.root {
+  $self: &;
+
+  width: 100%;
+  height: 100%;
+  color: $color-ink;
+
+  &__edge {
+    fill: $color-white;
+    stroke: $color-ink;
+    stroke-width: 8;
+  }
+  &__face {
+    fill: $color-yellow;
+    stroke: $color-white;
+    stroke-width: 4.8;
+  }
+  &__sparkles {
+    fill: currentColor;
+  }
+  text {
+    font: 400 15.5px $font-heading;
+    letter-spacing: -0.45px;
+    fill: currentColor;
+  }
+  &[data-print="crown"] {
+    color: $color-white;
+    #{$self}__face {
+      fill: $color-blue;
+    }
+    #{$self}__sparkles {
+      fill: $color-yellow;
+    }
+  }
+  &[data-print="target"] {
+    color: $color-green;
+    #{$self}__face {
+      fill: #ceea9b;
+    }
+  }
+  &[data-print="album"] #{$self}__face {
+    fill: #ffb6a4;
+  }
+  &[data-won="false"] {
+    color: #225c67;
+    #{$self}__face {
+      fill: rgb(224 255 247 / 44%);
+      stroke: currentColor;
+      stroke-dasharray: 6 5;
+      stroke-width: 2;
+    }
+  }
+}

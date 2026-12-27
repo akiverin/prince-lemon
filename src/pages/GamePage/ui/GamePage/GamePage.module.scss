@@ -1,0 +1,114 @@
+.root {
+  $self: &;
+
+  --header: 4.65rem;
+  --nav: calc(0rem + env(safe-area-inset-bottom, 0rem));
+  --available: calc(100dvh - var(--header) - var(--nav));
+  --cloth: #{$color-cloth};
+  --stripe: #{$color-stripe};
+  --still-garden: url("assets/scenes/garden.svg#still");
+  --still-coast: url("assets/scenes/coast.svg#still");
+  --still-roof: url("assets/scenes/roof.svg#still");
+  --scene-garden: var(--still-garden);
+  --scene-coast: var(--still-coast);
+  --scene-roof: var(--still-roof);
+  --scene: var(--scene-coast);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding-bottom: var(--nav);
+
+  @media (prefers-reduced-motion: no-preference) {
+    &[data-motion="on"] {
+      --scene-garden: url("assets/scenes/garden.svg");
+      --scene-coast: url("assets/scenes/coast.svg");
+      --scene-roof: url("assets/scenes/roof.svg");
+    }
+  }
+  &[data-scene="garden"] {
+    --scene: var(--scene-garden);
+  }
+  &[data-scene="roof"] {
+    --scene: var(--scene-roof);
+  }
+  &__backdrop {
+    position: fixed;
+    z-index: -1;
+    inset: var(--header) 0 0;
+    overflow: hidden;
+    background:
+      url("assets/oak.svg") center top / 45rem auto repeat,
+      $color-board;
+  }
+  &__view {
+    height: clamp(22rem, 41.667vw, 69dvh);
+    border-bottom: 3px solid $color-ink;
+    background: var(--scene) center 16% / cover no-repeat $color-sky;
+    transform-origin: top;
+    animation: panorama 0.62s cubic-bezier(0.22, 0.74, 0.2, 1) backwards;
+  }
+
+  @keyframes panorama {
+    from {
+      opacity: 0.82;
+      transform: scale(1.025);
+    }
+  }
+  &__content {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    animation: var(--motion-land) 0.35s cubic-bezier(0.2, 0.78, 0.22, 1);
+  }
+
+  @media (min-width: $desktop) {
+    &__content {
+      padding-block: 2.2rem;
+    }
+  }
+
+  &__notice {
+    @include pill;
+    position: fixed;
+    bottom: calc(var(--nav) + 5.75rem);
+    left: 50%;
+    z-index: 6;
+    width: max-content;
+    max-width: 90%;
+    padding: 0.85rem 1.2rem;
+    color: $color-white;
+    text-align: center;
+    pointer-events: none;
+    background: $color-ink;
+    box-shadow: 0 0.2rem 0.7rem rgb(0 0 0 / 20%);
+    transform: translateX(-50%);
+    animation: var(--motion-land) 0.3s ease-out;
+  }
+  &__warning {
+    padding: 0.25rem;
+    text-align: center;
+    background: $color-yellow;
+  }
+
+  @media (width <= 53.99rem) {
+    --header: clamp(3.5rem, 8dvh, 4.25rem);
+    --nav: calc(4.3rem + env(safe-area-inset-bottom));
+    &__backdrop {
+      @include cloth;
+    }
+    &__view {
+      height: 12rem;
+      background-position: center 22%;
+    }
+    &[data-screen="kitchen"] &__view,
+    &[data-screen="reward"] &__view,
+    &[data-screen="pack"] &__view {
+      display: none;
+    }
+  }
+}
